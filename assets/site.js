@@ -126,4 +126,8 @@ if (!calm) $$('.phones,.end').forEach(e => onScroll.push(() => {
   const r = e.getBoundingClientRect();
   if (r.bottom > 0 && r.top < innerHeight) e.style.setProperty('--y', e.matches('.end') ? (1 - clamp((innerHeight - r.top) / r.height)).toFixed(3) : ((r.top + r.height / 2 - innerHeight / 2) / innerHeight).toFixed(3));
 }));
+
+// ---- Pictures: no save menu and no dragging. This only discourages; whatever a browser shows can be copied.
+// The files stay open on purpose, so that image search can find them.
+for (const type of ['contextmenu', 'dragstart']) addEventListener(type, e => { if (e.target.matches?.('img')) e.preventDefault(); });
 run();

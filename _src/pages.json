@@ -28,7 +28,6 @@
    {"id": "euchologion", "cover": "book-euchologion", "beta": true,
     "h": ["الخولاجي المقدس", "Holy Euchologion", "Saint Euchologe"],
     "p": ["تابع القداس كلمة بكلمة.", "Follow the Liturgy word by word.", "Suivez la liturgie mot à mot."],
-    "alt": ["غلاف الخولاجي المقدس في بيجوم", "Cover of the Holy Euchologion in Pijom", "Couverture du Saint Euchologe dans Pijom"],
     "points": [
      ["القداس الباسيلي والغريغوري والكيرلسي، ورفع بخور عشية وباكر", "The liturgies of St. Basil, St. Gregory and St. Cyril, with the Raising of Incense for evening and morning", "Les liturgies de saint Basile, saint Grégoire et saint Cyrille, avec l’offrande de l’encens du soir et du matin"],
      ["العربية، والقبطية بحروف عربية، جنبًا إلى جنب", "Arabic, and Coptic in Arabic letters, side by side", "L’arabe, et le copte en lettres arabes, côte à côte"],

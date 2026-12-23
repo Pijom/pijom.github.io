@@ -1,0 +1,38 @@
+{
+ "light-day": {"file": "coptic-prayer-book-day", "alt": [
+  "كتاب صلاة قبطي بغلاف جلدي عليه صليب ذهبي، على منجلية خشبية بجوار شمعة ومبخرة",
+  "A Coptic prayer book with a gold cross on its leather cover, on a carved wooden lectern beside a candle and a censer",
+  "Un livre de prières copte relié de cuir et orné d’une croix dorée, sur un lutrin en bois sculpté, près d’une bougie et d’un encensoir"]},
+ "light-sunset": {"file": "coptic-prayer-book-sunset"},
+ "light-night": {"file": "coptic-prayer-book-night"},
+ "light-dawn": {"file": "coptic-prayer-book-dawn"},
+ "lectern": {"file": "coptic-book-on-lectern"},
+ "altar": {"file": "coptic-liturgy-altar", "alt": [
+  "كاهن يبخّر أمام المذبح في كنيسة قبطية، وحوله شماسان يحملان الشموع",
+  "A priest offering incense before the altar of a Coptic church, with two deacons holding candles",
+  "Un prêtre encense l’autel d’une église copte, entre deux diacres portant des cierges"]},
+ "hour-prime": {"file": "christ-resurrection-empty-tomb", "alt": [
+  "السيد المسيح القائم من الأموات أمام القبر الفارغ عند الفجر",
+  "The risen Christ before the empty tomb at dawn",
+  "Le Christ ressuscité devant le tombeau vide, à l’aube"]},
+ "hour-vespers": {"file": "cross-at-sunset-prayer", "alt": [
+  "ثلاثة قديسين يصلّون راكعين عند الصليب وقت الغروب، وعلى الصليب كفن أبيض",
+  "Three saints kneeling in prayer at sunset before the cross, draped with a white cloth",
+  "Trois saints en prière, à genoux au coucher du soleil devant la croix drapée d’un linge blanc"]},
+ "hour-none": {"file": "church-curtain-open-to-cross", "alt": [
+  "ستر أحمر مفتوح في قوس حجري داخل كنيسة، ومن ورائه الصليب في النور",
+  "A red curtain drawn open in a stone church archway, with the cross in the light beyond",
+  "Un rideau rouge ouvert sous une arche d’église en pierre, avec la croix dans la lumière au loin"]},
+ "book-agpeya": {"file": "agpeya-book-cover", "alt": [
+  "غلاف كتاب الأجبية في تطبيق بيجوم: جلد أحمر وصليب قبطي ذهبي",
+  "Cover of the Agpeya in the Pijom app: red leather with a gold Coptic cross",
+  "Couverture de l’Agpeya dans l’application Pijom : cuir rouge et croix copte dorée"]},
+ "book-bible": {"file": "holy-bible-coptic-cover", "alt": [
+  "غلاف الكتاب المقدس في تطبيق بيجوم: جلد غامق وصليب قبطي ذهبي",
+  "Cover of the Holy Bible in the Pijom app: dark leather with a gold Coptic cross",
+  "Couverture de la Sainte Bible dans l’application Pijom : cuir sombre et croix copte dorée"]},
+ "book-euchologion": {"file": "coptic-euchologion-book-cover", "alt": [
+  "غلاف الخولاجي المقدس في تطبيق بيجوم: جلد أحمر وصليب قبطي ذهبي",
+  "Cover of the Holy Euchologion in the Pijom app: red leather with a gold Coptic cross",
+  "Couverture du Saint Euchologe dans l’application Pijom : cuir rouge et croix copte dorée"]}
+}

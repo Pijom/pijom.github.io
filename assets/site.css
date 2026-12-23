@@ -334,3 +334,6 @@ dd{margin:0;font-weight:700}
   *,::before,::after{animation:none!important;transition:none!important}
   .opening{height:auto}
 }
+
+/* Saving a picture takes more than a right click, a drag or a long press. A screenshot always works; see site.js. */
+img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}

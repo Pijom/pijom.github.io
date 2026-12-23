@@ -3,6 +3,8 @@
 
 Words:      strings.json (home, header, footer), pages.json (features, contact, titles), about.<lang>.md
 Questions:  faq.json. "2" means question 2 of the home page (q2 and a2 in strings.json).
+Pictures:   images.json: the file name and the description (alt) of each picture, for blind visitors and image search.
+            An article's "image:" line uses a name from there; the picture needs a .webp and a .jpg (for sharing).
 Articles:   news/<address>/{ar,en,fr}.md. A new folder with the three files is a new article.
             After a real change to an article, add "updated: 2027-01-31" under "date:" in ar.md.
 For search and AI: robots.txt, sitemap.xml, llms.txt and the JSON-LD blocks are made here from the same words.
@@ -33,6 +35,7 @@ MONTHS = {'ar': 'يناير فبراير مارس أبريل مايو يونيو
 S = json.loads((SRC / 'strings.json').read_text('utf-8'))
 P = json.loads((SRC / 'pages.json').read_text('utf-8'))
 FAQ = [{'q': S['q' + x], 'a': S['a' + x]} if isinstance(x, str) else x for x in json.loads((SRC / 'faq.json').read_text('utf-8'))]
+IMAGES = json.loads((SRC / 'images.json').read_text('utf-8'))
 HOURS = json.loads((SRC / 'hours.json').read_text('utf-8'))
 VERSION = hashlib.md5(b''.join((ROOT / 'assets' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]
 esc = html.escape
@@ -76,8 +79,13 @@ def picture(name, w, h, alt='', lazy=True, cls=''):
             + (' loading="lazy" decoding="async"' if lazy else '') + '>')
 
 
+def art(key, w, h, lang=None, lazy=True, cls=''):
+    """A picture from images.json. Without lang it is decoration, or its link already says it, so alt stays empty."""
+    return picture(IMAGES[key]['file'] + '.webp', w, h, pick(IMAGES[key]['alt'], lang) if lang else '', lazy, cls)
+
+
 def phone(shot, lang, alt, lazy=True):
-    return f'<div class="phone">{picture(f"app-{shot}-{lang}.webp", 600, 1300, alt, lazy)}</div>'
+    return f'<div class="phone">{picture(f"pijom-app-{shot}-{lang}.webp", 600, 1300, alt, lazy)}</div>'
 
 
 # ---------------------------------------------------------------- articles
@@ -152,10 +160,10 @@ def date(art, lang):
     return f'<time datetime="{art["date"]}">{int(d)} {MONTHS[lang][int(m) - 1]} {y}</time>'
 
 
-def card(art, lang, lead=False, tag='h3'):
-    a = art[lang]
-    return (f'<a class="card{" lead" if lead else ""}" href="{BASE[lang]}news/{art["slug"]}/">'
-            f'{picture(art["image"] + ".webp", 1344, 756)}<div>{date(art, lang)}<{tag}>{esc(a["title"])}</{tag}><p>{esc(a["summary"])}</p></div></a>')
+def card(story, lang, lead=False, tag='h3'):
+    a = story[lang]
+    return (f'<a class="card{" lead" if lead else ""}" href="{BASE[lang]}news/{story["slug"]}/">'
+            f'{art(story["image"], 1344, 756)}<div>{date(story, lang)}<{tag}>{esc(a["title"])}</{tag}><p>{esc(a["summary"])}</p></div></a>')
 
 
 # ---------------------------------------------------------------- shared parts
@@ -201,7 +209,7 @@ def footer(lang):
 def end(lang, place):
     # When the app is out for iPhone or Linux, add its button (and a QR code) here.
     return f'''<section class="end">
-{picture("hour-none.webp", 1344, 756)}
+{art("hour-none", 1344, 756, lang)}
 <div><h2>{t("end_h", lang)}</h2>{get(lang, place)}<p>{t("end_p", lang)}</p></div>
 </section>'''
 
@@ -250,6 +258,9 @@ def write(url, text):
     out.write_text(text, 'utf-8')
 
 
+PICTURES = {}  # page address: its described pictures, for the sitemap
+
+
 def crumbs(address, lang, title):
     """Home > section > article, as structured data."""
     steps = [('', t('home', lang))]
@@ -263,6 +274,7 @@ def crumbs(address, lang, title):
 def page(address, lang, title, desc, main, tab='', image=None, data=(), preload='', cls=''):
     """Writes one page. address is '' for home, 'news/' and so on; each language has its own."""
     path = lambda x: BASE[x] + address
+    PICTURES[path(lang)] = dict.fromkeys(re.findall(r'<img src="([^"]+)"[^>]* alt="[^"]', main) + re.findall(r'<img class="light on" src="([^"]+)"', main))
     if address:
         data = (*data, crumbs(address, lang, title))
     write(path(lang), f'''<!DOCTYPE html>
@@ -285,12 +297,12 @@ def home(lang):
     feat = lambda k, ic: f'<li>{icon(ic)}<h3>{t(k + "_h", lang)}</h3><p>{t(k + "_p", lang)}</p></li>'
     fact = lambda k, ic: f'<li>{icon(ic)}<h3>{t(k + "_h", lang)}</h3><p>{t(k + "_p", lang)}</p></li>'
     book = lambda k, name, inside, tag='': (
-        f'<li><div class="vol"><div>{picture(inside + ".webp", 1344, 756)}</div>{picture(f"book-{name}.webp", 640, 960)}</div>'
+        f'<li><div class="vol"><div>{art(inside, 1344, 756)}</div>{art(f"book-{name}", 640, 960, lang)}</div>'
         f'<div><h3><a href="{base}features/#{name}">{t(k, lang)}</a></h3><p>{t(k + "_p", lang)}</p>{tag}</div></li>')
-    lights = ''.join(f'<img class="light" data-src="/assets/img/light-{x}.webp" width="1600" height="900" alt="">' for x in ('sunset', 'night', 'dawn'))
+    lights = ''.join(f'<img class="light" data-src="/assets/img/{IMAGES["light-" + x]["file"]}.webp" width="1600" height="900" alt="">' for x in ('sunset', 'night', 'dawn'))
     faqs = ''.join(f'<details{" open" if n == 1 else ""}><summary>{t(f"q{n}", lang)}</summary><p>{t(f"a{n}", lang)}</p></details>' for n in range(1, 6))
     main = f'''<section class="hero">
-<div class="lights"><img class="light on" src="/assets/img/light-day.webp" width="1600" height="900" alt="" fetchpriority="high">{lights}</div>
+<div class="lights"><img class="light on" src="/assets/img/{IMAGES["light-day"]["file"]}.webp" width="1600" height="900" alt="{pick(IMAGES["light-day"]["alt"], lang)}" fetchpriority="high">{lights}</div>
 <canvas data-dust="70" aria-hidden="true"></canvas>
 <div class="words"><h1>{t("hero_h", lang)}</h1><p>{t("hero_p", lang)}</p>
 <div class="acts">{get(lang, "hero")}<a class="btn ghost" href="#video">{icon("play")}{t("hero_more", lang)}</a></div>
@@ -311,7 +323,7 @@ def home(lang):
 <div class="back"></div><div class="pages"></div>
 <div class="leaf l3"><div></div><div><span class="cop">ⲡⲓϫⲱⲙ</span></div></div><div class="leaf l2"><div></div><div></div></div>
 <div class="leaf l1"><div></div><div></div></div>
-<div class="cover">{picture("book-agpeya.webp", 640, 960)}<div></div></div>
+<div class="cover">{art("book-agpeya", 640, 960)}<div></div></div>
 <div class="glow"></div></div>
 <div class="rise">{phone("home", lang, "")}</div></div>
 </div></section>
@@ -345,21 +357,20 @@ def home(lang):
     site = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#site', 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ'], 'url': SITE + '/', 'inLanguage': list(LANGS), 'publisher': {'@id': ORG['@id']}}
     app = {'@context': 'https://schema.org', '@type': 'MobileApplication', **APP_ID, 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ', 'Pijom: Agpeya, Bible, Liturgy'],
            'description': html.unescape(t('desc', lang)), 'url': SITE + base, 'image': f'{SITE}/assets/img/share-{lang}.jpg', 'installUrl': STORE, 'sameAs': [STORE],
-           'screenshot': [f'{SITE}/assets/img/app-{x}-{lang}.webp' for x in ('home', 'agpeya', 'audio', 'study')],
+           'screenshot': [f'{SITE}/assets/img/pijom-app-{x}-{lang}.webp' for x in ('home', 'agpeya', 'audio', 'study')],
            'featureList': [html.unescape(f'{pick(x["h"], lang)}: {pick(x["p"], lang)}') for x in P['features']['blocks']],
            'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'inLanguage': list(LANGS), 'isAccessibleForFree': True,
            'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'author': ORG}
     film = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': html.unescape(t('video_h', lang)), 'description': html.unescape(t('video_p', lang)),
             'thumbnailUrl': f'{SITE}/assets/img/video-{lang}.webp', 'contentUrl': f'{SITE}/assets/video/pijom-{lang}.mp4', 'uploadDate': '2026-12-23T00:00:00Z', 'duration': 'PT33S', 'inLanguage': lang}
     page('', lang, t('title', lang), t('desc', lang), main, data=(site, app, film), cls='home',
-         preload='<link rel="preload" href="/assets/img/light-day.webp" as="image">\n')
+         preload=f'<link rel="preload" href="/assets/img/{IMAGES["light-day"]["file"]}.webp" as="image">\n')
 
 
 def features(lang):
     f, out = P['features'], ''
     for n, b in enumerate(f['blocks']):
-        alt = pick(b['alt'], lang)
-        shot = phone(b['shot'], lang, alt) if 'shot' in b else picture(b['cover'] + '.webp', 640, 960, alt, cls='cover-art')
+        shot = phone(b['shot'], lang, pick(b['alt'], lang)) if 'shot' in b else art(b['cover'], 640, 960, lang, cls='cover-art')
         points = ''.join(f'<li>{icon("check")}<span>{pick(x, lang)}</span></li>' for x in b['points'])
         beta = f' <span class="beta">{t("beta", lang)}</span>' if b.get('beta') else ''
         out += f'''<section class="block{' paper' if n % 2 else ''}" id="{b['id']}"><div><h2>{pick(b['h'], lang)}{beta}</h2><p class="lead">{pick(b['p'], lang)}</p><ul>{points}</ul></div>{shot}</section>\n'''
@@ -371,15 +382,16 @@ def news(lang):
     cards = ''.join(card(a, lang, lead=i == 0, tag='h2') for i, a in enumerate(ARTICLES))
     page('news/', lang, pick(n['title'], lang), pick(n['desc'], lang),
          top(pick(n['h'], lang), pick(n['p'], lang)) + f'<section class="band"><div class="cards list">{cards}</div></section>' + end(lang, 'news'), 'news')
-    for art in ARTICLES:
-        a, others = art[lang], [x for x in ARTICLES if x is not art][:3]
-        url = f'{BASE[lang]}news/{art["slug"]}/'
-        data = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['summary'], 'datePublished': art['date'], 'dateModified': art['updated'], 'about': APP_ID,
-                'image': f'{SITE}/assets/img/share-{art["image"]}.jpg', 'inLanguage': lang, 'mainEntityOfPage': SITE + url,
+    for story in ARTICLES:
+        a, others = story[lang], [x for x in ARTICLES if x is not story][:3]
+        photo = IMAGES[story['image']]
+        url = f'{BASE[lang]}news/{story["slug"]}/'
+        data = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['summary'], 'datePublished': story['date'], 'dateModified': story['updated'], 'about': APP_ID,
+                'image': {'@type': 'ImageObject', 'url': f'{SITE}/assets/img/{photo["file"]}.jpg', 'caption': photo['alt'][LANGS.index(lang)], 'width': 1200, 'height': 675}, 'inLanguage': lang, 'mainEntityOfPage': SITE + url,
                 'author': ORG, 'publisher': {'@id': ORG['@id']}}
-        main = (top(esc(a['title']), date(art, lang)) + f'<article class="band"><div class="read">{picture(art["image"] + ".webp", 1344, 756, lazy=False)}{a["body"]}{get(lang, "article")}</div></article>'
+        main = (top(esc(a['title']), date(story, lang)) + f'<article class="band"><div class="read">{art(story["image"], 1344, 756, lang, lazy=False)}{a["body"]}{get(lang, "article")}</div></article>'
                 + f'<section class="band paper"><div class="row"><h2>{t("more_news", lang)}</h2><a class="more" href="{BASE[lang]}news/">{t("news_all", lang)}{ahead(lang)}</a></div><div class="cards pair">{"".join(card(x, lang) for x in others)}</div></section>')
-        page(f'news/{art["slug"]}/', lang, esc(a['title']) + ' | ' + ('بيجوم' if lang == 'ar' else 'Pijom'), esc(a['summary']), main, 'news', image=f'share-{art["image"]}.jpg', data=(data,))
+        page(f'news/{story["slug"]}/', lang, esc(a['title']) + ' | ' + ('بيجوم' if lang == 'ar' else 'Pijom'), esc(a['summary']), main, 'news', image=photo['file'] + '.jpg', data=(data,))
 
 
 def about(lang):
@@ -478,12 +490,13 @@ def not_found():
 def sitemap():
     addresses = ['', 'features/', 'news/', 'faq/', 'about/', 'contact/'] + [f'news/{a["slug"]}/' for a in ARTICLES]
     changed = {f'news/{a["slug"]}/': f'<lastmod>{a["updated"]}</lastmod>' for a in ARTICLES}
+    photos = lambda url: ''.join(f'<image:image><image:loc>{SITE}{x}</image:loc></image:image>' for x in PICTURES[url])
     urls = ''
     for a in addresses:
         links = ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{SITE}{BASE[x]}{a}"/>' for x in LANGS)
-        urls += ''.join(f'<url><loc>{SITE}{BASE[x]}{a}</loc>{changed.get(a, "")}{links}</url>\n' for x in LANGS)
+        urls += ''.join(f'<url><loc>{SITE}{BASE[x]}{a}</loc>{changed.get(a, "")}{links}{photos(BASE[x] + a)}</url>\n' for x in LANGS)
     write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-          f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}<url><loc>{SITE}/privacy.html</loc></url>\n</urlset>\n')
+          f'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{urls}<url><loc>{SITE}/privacy.html</loc></url>\n</urlset>\n')
 
 
 # "*" already lets everyone in. The names say it out loud, and are the place to close one door later.
