@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pijom — Agpeya, Bible, Liturgy</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1f2428;
+      --muted: #586069;
+      --accent: #7a2e2e;
+      --border: #e5e2dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141517;
+        --surface: #1d1f23;
+        --text: #eceef0;
+        --muted: #a1a8b0;
+        --accent: #d98276;
+        --border: #2e3238;
+      }
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    main {
+      max-width: 560px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 1.9rem;
+    }
+    p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+    a.btn.primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pijom</h1>
+    <p>A free, ad-free, non-profit companion for Coptic Orthodox prayer, the Holy Bible, and liturgy.</p>
+    <p dir="rtl">رفيق مجاني وخالٍ من الإعلانات للصلاة القبطية الأرثوذكسية والكتاب المقدس والكتب الطقسية.</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">Privacy Policy / سياسة الخصوصية</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.george.newagbia2020" target="_blank" rel="noopener noreferrer">Google Play</a>
+    </div>
+  </main>
+</body>
+</html>
