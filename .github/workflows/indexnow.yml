@@ -1,0 +1,16 @@
+# After GitHub Pages publishes, tells Bing and the other IndexNow engines which addresses to read again.
+# The key is public by design: it only proves that we own the site.
+name: IndexNow
+on: page_build
+permissions: {}
+jobs:
+  submit:
+    if: github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          curl -fsS --retry 3 https://pijom.github.io/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' \
+            | jq -Rn '{host: "pijom.github.io", key: "99a1cd194430f774a7c585d386e27ca4", urlList: [inputs]}' > body.json
+          jq '.urlList | length' body.json
+          curl -sS --fail-with-body --retry 3 -w 'HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://api.indexnow.org/indexnow

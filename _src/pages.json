@@ -94,5 +94,21 @@
    ["خطأ في نص أو ترجمة: اسم الكتاب والجزء، والكلمة كما تراها", "A mistake in a text or translation: the book, the part, and the word as you see it", "Une erreur dans un texte ou une traduction : le livre, la partie, et le mot tel que vous le voyez"],
    ["مشكلة في التطبيق: نوع الموبايل، وما حدث قبلها", "A problem in the app: your phone model, and what happened just before", "Un problème dans l’application : le modèle du téléphone, et ce qui s’est passé juste avant"],
    ["اقتراح: ما الذي تحتاجه في صلاتك أو قراءتك", "A suggestion: what you need when you pray or read", "Une suggestion : ce dont vous avez besoin pour prier ou lire"]]
- }
+ },
+ "faq": {
+  "title": ["أسئلة عن بيجوم والأجبية والخولاجي", "Questions about Pijom, the Agpeya and the Euchologion", "Questions sur Pijom, l’Agpeya et l’Euchologe"],
+  "desc": ["ما هو بيجوم؟ هل هو مجاني؟ هل يعمل بدون إنترنت؟ وما هي الأجبية والخولاجي؟ إجابات قصيرة.", "What is Pijom? Is it free? Does it work offline? What are the Agpeya and the Euchologion? Short answers.", "Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya et l’Euchologe ? Réponses courtes."],
+  "h": ["أسئلة شائعة", "Questions people ask", "Questions fréquentes"],
+  "p": ["عن التطبيق، وعن الكتب التي فيه.", "About the app, and the books inside it.", "Sur l’application, et sur les livres qu’elle contient."]
+ },
+ "facts": [
+  [["الاسم", "Name", "Nom"], ["بيجوم (ⲡⲓϫⲱⲙ)", "Pijom (ⲡⲓϫⲱⲙ, بيجوم)", "Pijom (ⲡⲓϫⲱⲙ, بيجوم)"]],
+  [["النوع", "What it is", "Ce que c’est"], ["تطبيق قبطي أرثوذكسي للصلاة والقراءة", "A Coptic Orthodox app for prayer and reading", "Une application copte orthodoxe pour prier et lire"]],
+  [["الكتب", "Books", "Livres"], ["الأجبية، والكتاب المقدس، والخولاجي المقدس (نسخة تجريبية)", "Agpeya, Holy Bible, Holy Euchologion (beta)", "Agpeya, Sainte Bible, Saint Euchologe (bêta)"]],
+  [["لغات التطبيق", "App languages", "Langues"], ["العربية والإنجليزية والفرنسية", "Arabic, English, French", "Arabe, anglais, français"]],
+  [["يعمل على", "Works on", "Fonctionne sur"], ["أندرويد", "Android", "Android"]],
+  [["السعر", "Price", "Prix"], ["مجاني، بلا إعلانات", "Free, with no ads", "Gratuit, sans publicité"]],
+  [["المطوّر", "Developer", "Développeur"], ["جورج نادي، GN Apps Studio", "George Nady, GN Apps Studio", "George Nady, GN Apps Studio"]],
+  [["البداية", "Since", "Depuis"], ["2019", "2019", "2019"]]
+ ]
 }

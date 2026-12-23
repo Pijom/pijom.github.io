@@ -1,4 +1,29 @@
+# Everyone is welcome.
 User-agent: *
+Allow: /
+
+# Search engines and assistants that answer with a link to the page.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+
+# AI companies that learn from public pages. To refuse one, move its line to a group of its own with "Disallow: /".
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://pijom.github.io/sitemap.xml

@@ -378,5 +378,8 @@
   "ربما تغيّر الرابط. ارجع إلى الصفحة الرئيسية.",
   "The link may have changed. Go back to the home page.",
   "Le lien a peut-être changé. Revenez à la page d’accueil."
- ]
+ ],
+ "nav_faq": ["أسئلة شائعة", "Questions", "Questions"],
+ "faq_all": ["كل الأسئلة", "All questions", "Toutes les questions"],
+ "facts_h": ["بيجوم باختصار", "Pijom at a glance", "Pijom en bref"]
 }

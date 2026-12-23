@@ -2,7 +2,10 @@
 """Builds the website from the words in this folder. Run: python3 _src/build.py
 
 Words:      strings.json (home, header, footer), pages.json (features, contact, titles), about.<lang>.md
+Questions:  faq.json. "2" means question 2 of the home page (q2 and a2 in strings.json).
 Articles:   news/<address>/{ar,en,fr}.md. A new folder with the three files is a new article.
+            After a real change to an article, add "updated: 2027-01-31" under "date:" in ar.md.
+For search and AI: robots.txt, sitemap.xml, llms.txt and the JSON-LD blocks are made here from the same words.
 Policy:     privacy_body.html. The address /privacy.html must never change (Google Play Console).
 Looks:      ../assets/site.css (the theme is the block of colours at the top) and ../assets/site.js
 GitHub Pages does not publish this folder, because its name starts with "_".
@@ -29,9 +32,15 @@ MONTHS = {'ar': 'يناير فبراير مارس أبريل مايو يونيو
 
 S = json.loads((SRC / 'strings.json').read_text('utf-8'))
 P = json.loads((SRC / 'pages.json').read_text('utf-8'))
+FAQ = [{'q': S['q' + x], 'a': S['a' + x]} if isinstance(x, str) else x for x in json.loads((SRC / 'faq.json').read_text('utf-8'))]
 HOURS = json.loads((SRC / 'hours.json').read_text('utf-8'))
 VERSION = hashlib.md5(b''.join((ROOT / 'assets' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]
 esc = html.escape
+
+# Who and what, for search engines and AI assistants. Every page points at the same two @ids.
+ORG = {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'GN Apps Studio', 'url': SITE + '/', 'logo': SITE + '/assets/img/icon-256.png', 'email': EMAIL,
+       'founder': {'@type': 'Person', 'name': 'George Nady'}, 'sameAs': [FACEBOOK]}
+APP_ID = {'@id': SITE + '/#app'}
 
 
 def pick(words, lang):
@@ -75,6 +84,11 @@ def phone(shot, lang, alt, lazy=True):
 def inline(text):
     text = re.sub(r'\[([^\]]+)\]\((/[^)\s]*)\)', r'<a href="\2">\1</a>', esc(text))
     return text.replace('ⲡⲓϫⲱⲙ', '<span class="cop" lang="cop">ⲡⲓϫⲱⲙ</span>')
+
+
+def plain(text):
+    """The same words without the [link](/address/) marks."""
+    return re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
 
 
 def clock(hour, lang):
@@ -124,7 +138,7 @@ def load_articles():
             top, body = (folder / f'{lang}.md').read_text('utf-8').split('\n\n', 1)
             meta = dict(line.split(': ', 1) for line in top.strip().split('\n'))
             art[lang] = {**meta, 'body': prose(body, lang)}
-        art.update(date=art['ar']['date'], order=int(art['ar']['order']), image=art['ar']['image'])
+        art.update(date=art['ar']['date'], updated=art['ar'].get('updated', art['ar']['date']), order=int(art['ar']['order']), image=art['ar']['image'])
         found.append(art)
     # Newest first; articles of the same day follow their "order" line.
     return sorted(sorted(found, key=lambda a: a['order']), key=lambda a: a['date'], reverse=True)
@@ -179,7 +193,7 @@ def footer(lang):
     base = BASE[lang]
     links = ''.join(f'<a href="{base}{x}/">{t("nav_" + x, lang)}</a>' for x in TABS)
     return f'''<footer class="foot">
-<nav>{links}<a href="/privacy.html#{lang}">{t("privacy", lang)}</a><a href="{FACEBOOK}">Facebook</a></nav>
+<nav>{links}<a href="/privacy.html#{lang}">{t("privacy", lang)}</a><a href="{base}faq/">{t("nav_faq", lang)}</a><a href="{FACEBOOK}">Facebook</a></nav>
 <div><span>{t("foot_line", lang)}</span><span>{t("copyright", lang)}</span></div>
 </footer>'''
 
@@ -206,6 +220,7 @@ def head(lang, title, desc, url, alternates, image, data, preload=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{SITE}{url}">
 {alt}<meta property="og:type" content="{'article' if '/news/' in url and not url.endswith('/news/') else 'website'}">
 <meta property="og:site_name" content="Pijom">
@@ -235,9 +250,21 @@ def write(url, text):
     out.write_text(text, 'utf-8')
 
 
+def crumbs(address, lang, title):
+    """Home > section > article, as structured data."""
+    steps = [('', t('home', lang))]
+    if address.startswith('news/') and address != 'news/':
+        steps.append(('news/', t('nav_news', lang)))
+    steps.append((address, title.split(' | ')[0]))
+    return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': n, 'name': html.unescape(name), 'item': SITE + BASE[lang] + a} for n, (a, name) in enumerate(steps, 1)]}
+
+
 def page(address, lang, title, desc, main, tab='', image=None, data=(), preload='', cls=''):
     """Writes one page. address is '' for home, 'news/' and so on; each language has its own."""
     path = lambda x: BASE[x] + address
+    if address:
+        data = (*data, crumbs(address, lang, title))
     write(path(lang), f'''<!DOCTYPE html>
 <html lang="{lang}" dir="{'rtl' if lang == 'ar' else 'ltr'}">
 <head>
@@ -312,17 +339,19 @@ def home(lang):
 <div class="cards">{"".join(card(a, lang, lead=i == 0) for i, a in enumerate(ARTICLES[:3]))}</div>
 </section>
 
-<section class="band paper"><div class="faq"><h2>{t("faq_h", lang)}</h2><div>{faqs}</div></div></section>
+<section class="band paper"><div class="faq"><h2>{t("faq_h", lang)}</h2><div>{faqs}<a class="more" href="{base}faq/">{t("faq_all", lang)}{ahead(lang)}</a></div></div></section>
 
 {end(lang, "home")}'''
-    url = SITE + base
-    app = {'@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ', 'Pijom: Agpeya, Bible, Liturgy'],
-           'description': html.unescape(t('desc', lang)), 'url': url, 'image': f'{SITE}/assets/img/share-{lang}.jpg', 'installUrl': STORE,
-           'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'inLanguage': list(LANGS),
-           'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'author': {'@type': 'Organization', 'name': 'GN Apps Studio', 'url': SITE + '/', 'sameAs': [FACEBOOK]}}
+    site = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#site', 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ'], 'url': SITE + '/', 'inLanguage': list(LANGS), 'publisher': {'@id': ORG['@id']}}
+    app = {'@context': 'https://schema.org', '@type': 'MobileApplication', **APP_ID, 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ', 'Pijom: Agpeya, Bible, Liturgy'],
+           'description': html.unescape(t('desc', lang)), 'url': SITE + base, 'image': f'{SITE}/assets/img/share-{lang}.jpg', 'installUrl': STORE, 'sameAs': [STORE],
+           'screenshot': [f'{SITE}/assets/img/app-{x}-{lang}.webp' for x in ('home', 'agpeya', 'audio', 'study')],
+           'featureList': [html.unescape(f'{pick(x["h"], lang)}: {pick(x["p"], lang)}') for x in P['features']['blocks']],
+           'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'inLanguage': list(LANGS), 'isAccessibleForFree': True,
+           'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'author': ORG}
     film = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': html.unescape(t('video_h', lang)), 'description': html.unescape(t('video_p', lang)),
             'thumbnailUrl': f'{SITE}/assets/img/video-{lang}.webp', 'contentUrl': f'{SITE}/assets/video/pijom-{lang}.mp4', 'uploadDate': '2026-12-23T00:00:00Z', 'duration': 'PT33S', 'inLanguage': lang}
-    page('', lang, t('title', lang), t('desc', lang), main, data=(app, film), cls='home',
+    page('', lang, t('title', lang), t('desc', lang), main, data=(site, app, film), cls='home',
          preload='<link rel="preload" href="/assets/img/light-day.webp" as="image">\n')
 
 
@@ -345,9 +374,9 @@ def news(lang):
     for art in ARTICLES:
         a, others = art[lang], [x for x in ARTICLES if x is not art][:3]
         url = f'{BASE[lang]}news/{art["slug"]}/'
-        data = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['summary'], 'datePublished': art['date'],
+        data = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['summary'], 'datePublished': art['date'], 'dateModified': art['updated'], 'about': APP_ID,
                 'image': f'{SITE}/assets/img/share-{art["image"]}.jpg', 'inLanguage': lang, 'mainEntityOfPage': SITE + url,
-                'author': {'@type': 'Organization', 'name': 'GN Apps Studio', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': 'Pijom', 'logo': f'{SITE}/assets/img/icon-256.png'}}
+                'author': ORG, 'publisher': {'@id': ORG['@id']}}
         main = (top(esc(a['title']), date(art, lang)) + f'<article class="band"><div class="read">{picture(art["image"] + ".webp", 1344, 756, lazy=False)}{a["body"]}{get(lang, "article")}</div></article>'
                 + f'<section class="band paper"><div class="row"><h2>{t("more_news", lang)}</h2><a class="more" href="{BASE[lang]}news/">{t("news_all", lang)}{ahead(lang)}</a></div><div class="cards pair">{"".join(card(x, lang) for x in others)}</div></section>')
         page(f'news/{art["slug"]}/', lang, esc(a['title']) + ' | ' + ('بيجوم' if lang == 'ar' else 'Pijom'), esc(a['summary']), main, 'news', image=f'share-{art["image"]}.jpg', data=(data,))
@@ -355,10 +384,23 @@ def news(lang):
 
 def about(lang):
     a = P['about']
+    glance = ''.join(f'<div><dt>{pick(k, lang)}</dt><dd>{inline(v[LANGS.index(lang)])}</dd></div>' for k, v in P['facts'])
+    data = {'@context': 'https://schema.org', '@type': 'AboutPage', 'name': html.unescape(pick(a['title'], lang)), 'url': f'{SITE}{BASE[lang]}about/', 'inLanguage': lang, 'mainEntity': APP_ID, 'publisher': ORG}
     facts = ''.join(f'<li>{icon(i)}<h3>{t(k + "_h", lang)}</h3><p>{t(k + "_p", lang)}</p></li>' for k, i in (('p1', 'ban'), ('p2', 'user-x'), ('p3', 'wifi-off')))
     page('about/', lang, pick(a['title'], lang), pick(a['desc'], lang),
-         top(pick(a['h'], lang), pick(a['p'], lang)) + f'<section class="band"><div class="read">{prose((SRC / f"about.{lang}.md").read_text("utf-8"), lang)}</div></section>'
-         f'<section class="band leather"><h2>{t("more_h", lang)}</h2><ul class="facts">{facts}</ul></section>' + end(lang, 'about'), 'about')
+         top(pick(a['h'], lang), pick(a['p'], lang)) + f'<section class="band"><div class="read">{prose((SRC / f"about.{lang}.md").read_text("utf-8"), lang)}<h2>{t("facts_h", lang)}</h2><dl class="glance">{glance}</dl></div></section>'
+         f'<section class="band leather"><h2>{t("more_h", lang)}</h2><ul class="facts">{facts}</ul></section>' + end(lang, 'about'), 'about', data=(data,))
+
+
+def faq(lang):
+    f, i = P['faq'], LANGS.index(lang)
+    asked = [(x['q'][i], x['a'][i]) for x in FAQ]
+    # Google stopped showing FAQ results in May 2026; the block stays because other engines may still read it.
+    data = {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': lang, 'about': APP_ID, 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in asked]}
+    body = ''.join(f'<h2>{esc(q)}</h2><p>{inline(a)}</p>' for q, a in asked)
+    page('faq/', lang, pick(f['title'], lang), pick(f['desc'], lang), top(pick(f['h'], lang), pick(f['p'], lang))
+         + f'<section class="band"><div class="read">{body}</div></section>' + end(lang, 'faq'), data=(data,))
 
 
 # The contact form is switched off (George, 2026-12-23): the page shows an email link only.
@@ -421,7 +463,7 @@ def not_found():
     write('/404.html', f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-{head('ar', t('nf_h', 'ar') + ' | Pijom', t('nf_p', 'ar'), '/404.html', {}, 'share-ar.jpg', ()).replace('<link rel="canonical"', '<meta name="robots" content="noindex">' + chr(10) + '<link rel="canonical"')}</head>
+{head('ar', t('nf_h', 'ar') + ' | Pijom', t('nf_p', 'ar'), '/404.html', {}, 'share-ar.jpg', ()).replace('max-image-preview:large', 'noindex')}</head>
 <body>
 {header('ar', lambda x: BASE[x])}<main id="main-ar">
 {top(t('nf_h', 'ar'), t('nf_p', 'ar'))}
@@ -434,19 +476,64 @@ def not_found():
 
 
 def sitemap():
-    addresses = ['', 'features/', 'news/', 'about/', 'contact/'] + [f'news/{a["slug"]}/' for a in ARTICLES]
+    addresses = ['', 'features/', 'news/', 'faq/', 'about/', 'contact/'] + [f'news/{a["slug"]}/' for a in ARTICLES]
+    changed = {f'news/{a["slug"]}/': f'<lastmod>{a["updated"]}</lastmod>' for a in ARTICLES}
     urls = ''
     for a in addresses:
         links = ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{SITE}{BASE[x]}{a}"/>' for x in LANGS)
-        urls += ''.join(f'<url><loc>{SITE}{BASE[x]}{a}</loc>{links}</url>\n' for x in LANGS)
+        urls += ''.join(f'<url><loc>{SITE}{BASE[x]}{a}</loc>{changed.get(a, "")}{links}</url>\n' for x in LANGS)
     write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}<url><loc>{SITE}/privacy.html</loc></url>\n</urlset>\n')
-    write('/robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+
+
+# "*" already lets everyone in. The names say it out loud, and are the place to close one door later.
+SEARCH_BOTS = 'OAI-SearchBot ChatGPT-User Claude-SearchBot Claude-User PerplexityBot Perplexity-User Googlebot Bingbot Applebot DuckAssistBot MistralAI-User'.split()
+TRAINING_BOTS = 'GPTBot ClaudeBot Google-Extended Applebot-Extended CCBot Meta-ExternalAgent Amazonbot'.split()
+
+
+def robots():
+    group = lambda note, bots: f'# {note}\n' + ''.join(f'User-agent: {b}\n' for b in bots) + 'Allow: /\n\n'
+    write('/robots.txt', group('Everyone is welcome.', ['*'])
+          + group('Search engines and assistants that answer with a link to the page.', SEARCH_BOTS)
+          + group('AI companies that learn from public pages. To refuse one, move its line to a group of its own with "Disallow: /".', TRAINING_BOTS)
+          + f'Sitemap: {SITE}/sitemap.xml\n')
+
+
+def llms():
+    """llms.txt: the site in one plain page (llmstxt.org). Google ignores it and few bots read it; it costs nothing."""
+    en = LANGS.index('en')
+    link = lambda lang, a, name, note: f'- [{html.unescape(name)}]({SITE}{BASE[lang]}{a}): {html.unescape(note)}\n'
+    pages = lambda lang: link(lang, '', t('title', lang), t('desc', lang)) + ''.join(
+        link(lang, x + '/', pick(P[x]['title'], lang), pick(P[x]['desc'], lang)) for x in ('features', 'faq', 'about', 'news', 'contact')) + ''.join(
+        link(lang, f'news/{a["slug"]}/', esc(a[lang]['title']), esc(a[lang]['summary'])) for a in ARTICLES)
+    write('/llms.txt', f'''# Pijom
+
+> {S['desc'][en]}
+
+{''.join(f"- {k[en]}: {v[en]}" + chr(10) for k, v in P['facts'])}- Google Play: {STORE}
+- Contact: {EMAIL}
+
+## Features
+
+{''.join(f"### {b['h'][en]}" + chr(10) + chr(10) + ''.join(f"- {x[en]}" + chr(10) for x in b['points']) + chr(10) for b in P['features']['blocks'])}## Questions
+
+{''.join(f"### {x['q'][en]}" + chr(10) + chr(10) + plain(x['a'][en]) + chr(10) + chr(10) for x in FAQ)}## Pages in English
+
+{pages('en')}- [Privacy policy]({SITE}/privacy.html): What the app keeps on the device, in English, Arabic and French.
+
+## الصفحات بالعربية
+
+{pages('ar')}
+## Pages en français
+
+{pages('fr')}''')
 
 
 if __name__ == '__main__':
     for language in LANGS:
-        home(language), features(language), news(language), about(language), contact(language)
+        home(language), features(language), news(language), faq(language), about(language), contact(language)
     privacy()
     not_found()
     sitemap()
+    robots()
+    llms()
