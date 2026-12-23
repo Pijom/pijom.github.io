@@ -1,0 +1,122 @@
+[
+ {
+  "id": "prime",
+  "start": 6,
+  "end": 9,
+  "name": {
+   "ar": "صلاة باكر",
+   "en": "Morning Prayer",
+   "fr": "Prière du matin"
+  },
+  "recalls": {
+   "ar": "نشكر الله على انقضاء الليل بسلام، ونذكر قيامة السيد المسيح في باكر النهار.",
+   "en": "We thank God for a peaceful night and remember the Resurrection at dawn.",
+   "fr": "Nous remercions Dieu pour la nuit passée en paix et célébrons la Résurrection à l’aube."
+  }
+ },
+ {
+  "id": "terce",
+  "start": 9,
+  "end": 12,
+  "name": {
+   "ar": "صلاة الساعة الثالثة",
+   "en": "Third Hour",
+   "fr": "Troisième Heure"
+  },
+  "recalls": {
+   "ar": "في مثل هذه الساعة حل الروح القدس على التلاميذ الأطهار.",
+   "en": "The hour the Holy Spirit came upon the disciples.",
+   "fr": "L’heure où le Saint-Esprit est descendu sur les disciples."
+  }
+ },
+ {
+  "id": "sext",
+  "start": 12,
+  "end": 15,
+  "name": {
+   "ar": "صلاة الساعة السادسة",
+   "en": "Sixth Hour",
+   "fr": "Sixième Heure"
+  },
+  "recalls": {
+   "ar": "في مثل هذه الساعة من النهار صلب مخلصنا.",
+   "en": "The hour our Saviour was crucified.",
+   "fr": "L’heure où notre Sauveur fut crucifié."
+  }
+ },
+ {
+  "id": "none",
+  "start": 15,
+  "end": 17,
+  "name": {
+   "ar": "صلاة الساعة التاسعة",
+   "en": "Ninth Hour",
+   "fr": "Neuvième Heure"
+  },
+  "recalls": {
+   "ar": "أسلم ربنا يسوع الروح، فانشق حجاب الهيكل من وسطه.",
+   "en": "Our Lord gave up His spirit, and the veil of the temple was torn.",
+   "fr": "Notre Seigneur rendit l’esprit, et le voile du temple se déchira."
+  }
+ },
+ {
+  "id": "vespers",
+  "start": 17,
+  "end": 18,
+  "name": {
+   "ar": "صلاة الغروب",
+   "en": "Sunset Prayer",
+   "fr": "Prière du coucher du soleil"
+  },
+  "recalls": {
+   "ar": "نذكر إنزال جسد السيد المسيح من على الصليب، ونشكر الرب على حفظه إيانا إلى المساء.",
+   "en": "We remember Christ taken down from the Cross, and thank the Lord for keeping us until evening.",
+   "fr": "Nous nous souvenons de la descente de la Croix et remercions le Seigneur de nous avoir gardés jusqu’au soir."
+  }
+ },
+ {
+  "id": "compline",
+  "start": 18,
+  "end": 23,
+  "name": {
+   "ar": "صلاة النوم",
+   "en": "Compline",
+   "fr": "Complies"
+  },
+  "recalls": {
+   "ar": "رتبت بمناسبة وضع سيدنا في القبر.",
+   "en": "We remember Christ laid in the tomb, and ask forgiveness before we sleep.",
+   "fr": "Nous nous souvenons du Christ mis au tombeau et demandons pardon avant de dormir."
+  }
+ },
+ {
+  "id": "midnight",
+  "start": 23,
+  "end": 27,
+  "name": {
+   "ar": "صلاة نصف الليل",
+   "en": "Midnight Prayer",
+   "fr": "Prière de minuit"
+  },
+  "recalls": {
+   "ar": "ثلاث خدمات، تذكارًا للصلوات الثلاث لفادينا في بستان جثسيماني.",
+   "en": "Three watches, for the three prayers of our Saviour in Gethsemane.",
+   "fr": "Trois veilles, pour les trois prières de notre Sauveur à Gethsémani."
+  }
+ },
+ {
+  "id": "veil",
+  "start": 27,
+  "end": 30,
+  "name": {
+   "ar": "صلاة الستار",
+   "en": "Veil Prayer",
+   "fr": "Prière du Voile"
+  },
+  "recalls": {
+   "ar": "صلاة خاصة بالآباء الرهبان.",
+   "en": "A prayer of the monks.",
+   "fr": "Une prière propre aux moines."
+  }
+ }
+]

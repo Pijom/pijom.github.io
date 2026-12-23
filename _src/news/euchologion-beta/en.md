@@ -1,0 +1,21 @@
+title: The Euchologion comes to Pijom, in beta
+summary: Follow the Liturgy in Arabic and Coptic side by side, and open the Liturgy map to see where you are.
+date: 2026-12-23
+order: 1
+image: altar
+
+The Holy Euchologion is now the third book in Pijom, beside the Agpeya and the Holy Bible. It is in beta, and we are still reviewing it.
+
+## What is in it now
+- The liturgies of St. Basil, St. Gregory and St. Cyril
+- The Raising of Incense, evening and morning
+- Notes that explain the rites
+
+## Arabic and Coptic side by side
+You choose which languages appear and in what order, and each line stays level with its match. The Coptic is written in Arabic letters, so that Arabic readers can follow it easily. You can also see who prays each part: the priest, the deacon or the people.
+
+## The Liturgy map
+Open the map to see every part of the Liturgy and where you are now. One tap takes you to any part.
+
+## Help us review it
+If you find a mistake in a text or a translation, write to us from the [Contact page](/en/contact/) and name the part.

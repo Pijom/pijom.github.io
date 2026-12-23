@@ -1,0 +1,382 @@
+{
+ "nav_features": [
+  "المميزات",
+  "Features",
+  "Fonctions"
+ ],
+ "nav_news": [
+  "الجديد",
+  "News",
+  "Actualités"
+ ],
+ "nav_about": [
+  "عن بيجوم",
+  "About",
+  "À propos"
+ ],
+ "nav_contact": [
+  "تواصل معنا",
+  "Contact",
+  "Contact"
+ ],
+ "get": [
+  "نزّل بيجوم مجانًا",
+  "Get Pijom free",
+  "Installer Pijom gratuitement"
+ ],
+ "get_short": [
+  "نزّل التطبيق",
+  "Get the app",
+  "Installer"
+ ],
+ "on_play": [
+  "لأندرويد من Google Play",
+  "For Android, on Google Play",
+  "Pour Android, sur Google Play"
+ ],
+ "hero_h": [
+  "صلواتك وكتابك المقدس في تطبيق واحد",
+  "Your prayers and your Bible, in one app",
+  "Vos prières et votre Bible dans une seule application"
+ ],
+ "hero_p": [
+  "بيجوم تطبيق قبطي أرثوذكسي للأجبية والكتاب المقدس والخولاجي والتقويم القبطي. مجاني، وبلا إعلانات.",
+  "Pijom is a Coptic Orthodox app for the Agpeya, the Holy Bible, the Euchologion and the Coptic calendar. Free, with no ads.",
+  "Pijom est une application copte orthodoxe pour l’Agpeya, la Sainte Bible, l’Euchologe et le calendrier copte. Gratuite et sans publicité."
+ ],
+ "hero_more": [
+  "شاهد الفيديو",
+  "Watch the video",
+  "Voir la vidéo"
+ ],
+ "video_h": [
+  "شاهد بيجوم في نصف دقيقة",
+  "See Pijom in half a minute",
+  "Pijom en trente secondes"
+ ],
+ "video_p": [
+  "جولة سريعة داخل التطبيق: الصلوات، والقراءة، والاستماع، ومشاركة الآيات.",
+  "A quick look inside the app: praying, reading, listening and sharing verses.",
+  "Un aperçu de l’application : prier, lire, écouter et partager des versets."
+ ],
+ "book_h": [
+  "بيجوم يعني «الكتاب»",
+  "Pijom means “the Book”",
+  "Pijom veut dire « le Livre »"
+ ],
+ "book_p": [
+  "الاسم من اللغة القبطية. بدأ بيجوم عام 2019 كمشروع روحي شخصي، ليجمع كتب الصلاة والقراءة في مكان واحد قريب منك.",
+  "The name is Coptic. Pijom began in 2019 as a personal spiritual project, to keep the books we pray and read from in one place, close at hand.",
+  "Le nom vient du copte. Pijom est né en 2019, comme un projet spirituel personnel, pour réunir en un seul lieu les livres de prière et de lecture."
+ ],
+ "book_link": [
+  "اعرف قصة بيجوم",
+  "Read the story of Pijom",
+  "Lire l’histoire de Pijom"
+ ],
+ "three_h": [
+  "ثلاثة كتب في جيبك",
+  "Three books in your pocket",
+  "Trois livres dans votre poche"
+ ],
+ "ag": [
+  "الأجبية",
+  "Agpeya",
+  "Agpeya"
+ ],
+ "ag_p": [
+  "كل صلوات السواعي من باكر إلى نصف الليل، مقروءة ومسموعة، ومعها صلوات قبل القداس.",
+  "All the hours from Prime to Midnight, to read and to hear, with the prayers before the Liturgy.",
+  "Toutes les heures, du matin à minuit, à lire et à écouter, avec les prières avant la liturgie."
+ ],
+ "bi": [
+  "الكتاب المقدس",
+  "Holy Bible",
+  "Sainte Bible"
+ ],
+ "bi_p": [
+  "ابحث عن السفر، واقرأ بدون إنترنت، وظلّل واكتب، ثم تابع من حيث توقفت.",
+  "Find a book, read offline, highlight and take notes, then continue where you stopped.",
+  "Cherchez un livre, lisez hors ligne, surlignez, notez, puis reprenez où vous étiez."
+ ],
+ "eu": [
+  "الخولاجي المقدس",
+  "Holy Euchologion",
+  "Saint Euchologe"
+ ],
+ "eu_p": [
+  "القداس الباسيلي والغريغوري والكيرلسي ورفع البخور، بالعربية والقبطية جنبًا إلى جنب.",
+  "The liturgies of St. Basil, St. Gregory and St. Cyril and the Raising of Incense, Arabic beside Coptic.",
+  "Les liturgies de saint Basile, saint Grégoire et saint Cyrille et l’offrande de l’encens, arabe et copte côte à côte."
+ ],
+ "beta": [
+  "نسخة تجريبية",
+  "Beta",
+  "Version bêta"
+ ],
+ "show_h": [
+  "كل يوم مع بيجوم",
+  "Every day with Pijom",
+  "Chaque jour avec Pijom"
+ ],
+ "s1_h": [
+  "استمع إلى الصلوات",
+  "Listen to the prayers",
+  "Écoutez les prières"
+ ],
+ "s1_p": [
+  "صلوات السواعي مسجلة، ويستمر الصوت والشاشة مغلقة.",
+  "The hours are recorded, and the audio keeps playing when the screen is off.",
+  "Les heures sont enregistrées, et le son continue écran éteint."
+ ],
+ "s2_h": [
+  "ظلّل واكتب تأملك",
+  "Highlight and write notes",
+  "Surlignez et prenez des notes"
+ ],
+ "s2_p": [
+  "آياتك وملاحظاتك في مكان واحد، مع البحث والترتيب.",
+  "Your verses and notes in one place, with search and sorting.",
+  "Vos versets et vos notes au même endroit, avec recherche et tri."
+ ],
+ "s3_h": [
+  "التقويم القبطي",
+  "Coptic calendar",
+  "Calendrier copte"
+ ],
+ "s3_p": [
+  "التاريخ القبطي والميلادي معًا، بألوان الأصوام والأعياد.",
+  "Coptic and Gregorian dates together, with colors for fasts and feasts.",
+  "Dates coptes et grégoriennes ensemble, avec les couleurs des jeûnes et des fêtes."
+ ],
+ "s4_h": [
+  "تذكير بكل صلاة",
+  "A reminder for each prayer",
+  "Un rappel pour chaque prière"
+ ],
+ "s4_p": [
+  "في موعدها، أو في الوقت الذي تختاره.",
+  "At its hour, or at a time you choose.",
+  "À son heure, ou à celle que vous choisissez."
+ ],
+ "all_features": [
+  "كل المميزات",
+  "See all features",
+  "Toutes les fonctions"
+ ],
+ "more_h": [
+  "مجاني، وبلا إعلانات، وبلا حساب",
+  "Free, with no ads and no account",
+  "Gratuit, sans publicité et sans compte"
+ ],
+ "p1_h": [
+  "بلا إعلانات",
+  "No ads",
+  "Aucune publicité"
+ ],
+ "p1_p": [
+  "لا شيء يقطع صلاتك.",
+  "Nothing interrupts your prayer.",
+  "Rien n’interrompt votre prière."
+ ],
+ "p2_h": [
+  "بلا حساب",
+  "No account",
+  "Aucun compte"
+ ],
+ "p2_p": [
+  "ملاحظاتك وسجل قراءتك يبقيان على جهازك.",
+  "Your notes and reading history stay on your device.",
+  "Vos notes et votre historique restent sur votre appareil."
+ ],
+ "p3_h": [
+  "بدون إنترنت",
+  "Works offline",
+  "Hors ligne"
+ ],
+ "p3_p": [
+  "نزّل ما تحتاجه مرة واحدة، ثم اقرأ في أي مكان.",
+  "Download what you need once, then read anywhere.",
+  "Téléchargez une fois, puis lisez partout."
+ ],
+ "news_h": [
+  "الجديد في بيجوم",
+  "What’s new in Pijom",
+  "Du nouveau dans Pijom"
+ ],
+ "news_all": [
+  "كل المقالات",
+  "All articles",
+  "Tous les articles"
+ ],
+ "faq_h": [
+  "أسئلة شائعة",
+  "Questions people ask",
+  "Questions fréquentes"
+ ],
+ "q1": [
+  "هل بيجوم مجاني فعلًا؟",
+  "Is Pijom really free?",
+  "Pijom est-il vraiment gratuit ?"
+ ],
+ "a1": [
+  "نعم، كله مجاني وبلا إعلانات.",
+  "Yes, all of it, with no ads.",
+  "Oui, entièrement, et sans publicité."
+ ],
+ "q2": [
+  "هل يعمل بدون إنترنت؟",
+  "Does it work offline?",
+  "Fonctionne-t-il hors ligne ?"
+ ],
+ "q3": [
+  "بأي لغات تتوفر الصلوات؟",
+  "Which languages are the prayers in?",
+  "Dans quelles langues sont les prières ?"
+ ],
+ "q4": [
+  "هل يوجد بيجوم لآيفون؟",
+  "Is there an iPhone version?",
+  "Existe-t-il une version iPhone ?"
+ ],
+ "q5": [
+  "ما هي الأجبية؟",
+  "What is the Agpeya?",
+  "Qu’est-ce que l’Agpeya ?"
+ ],
+ "end_h": [
+  "نزّل بيجوم وابدأ اليوم",
+  "Get Pijom and start today",
+  "Installez Pijom dès aujourd’hui"
+ ],
+ "end_p": [
+  "أكثر من 10 آلاف تنزيل على Google Play. صلّوا لأجلنا.",
+  "More than 10,000 downloads on Google Play. Please pray for us.",
+  "Plus de 10 000 téléchargements sur Google Play. Priez pour nous."
+ ],
+ "privacy": [
+  "سياسة الخصوصية",
+  "Privacy policy",
+  "Confidentialité"
+ ],
+ "copyright": [
+  "© 2026 GN Apps Studio",
+  "© 2026 GN Apps Studio",
+  "© 2026 GN Apps Studio"
+ ],
+ "foot_line": [
+  "تطبيق قبطي أرثوذكسي للصلاة والقراءة",
+  "A Coptic Orthodox app for prayer and reading",
+  "Une application copte orthodoxe pour prier et lire"
+ ],
+ "a2": [
+  "نعم. نصوص الأجبية موجودة في التطبيق من البداية. أما نسخ الكتاب المقدس والتسجيلات الصوتية فتنزّلها مرة واحدة، ثم تستخدمها بدون اتصال.",
+  "Yes. The Agpeya texts come with the app. Bible copies and recordings are downloaded once, then work without a connection.",
+  "Oui. Les textes de l’Agpeya sont inclus dans l’application. Les Bibles et les enregistrements se téléchargent une fois, puis fonctionnent sans connexion."
+ ],
+ "a3": [
+  "التطبيق وصلوات الأجبية بالعربية والإنجليزية والفرنسية. والخولاجي بالعربية والقبطية.",
+  "The app and the Agpeya are in Arabic, English and French. The Euchologion is in Arabic and Coptic.",
+  "L’application et l’Agpeya sont en arabe, en anglais et en français. L’Euchologe est en arabe et en copte."
+ ],
+ "a4": [
+  "بيجوم متاح حاليًا لأندرويد فقط، من Google Play.",
+  "Pijom is available for Android only at the moment, on Google Play.",
+  "Pijom est pour l’instant disponible uniquement sur Android, dans Google Play."
+ ],
+ "a5": [
+  "كتاب صلوات السواعي في الكنيسة القبطية الأرثوذكسية. لكل ساعة من اليوم صلاة فيها مزامير وإنجيل وقطع، وتذكّرنا بحدث في حياة السيد المسيح أو الكنيسة.",
+  "The Coptic Orthodox book of hours. Each hour of the day has a prayer with psalms, a Gospel reading and litanies, and recalls an event in the life of Christ or the Church.",
+  "Le livre des heures de l’Église copte orthodoxe. Chaque heure du jour a sa prière, avec des psaumes, un Évangile et des litanies, et rappelle un événement de la vie du Christ ou de l’Église."
+ ],
+ "title": [
+  "بيجوم: تطبيق الأجبية والكتاب المقدس والخولاجي",
+  "Pijom: Agpeya, Bible and Coptic Liturgy App",
+  "Pijom : Agpeya, Bible et liturgie copte"
+ ],
+ "desc": [
+  "تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.",
+  "Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion and the Coptic calendar. No ads, no account.",
+  "Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe et le calendrier copte. Sans publicité ni compte."
+ ],
+ "sharealt": [
+  "بيجوم: الأجبية والكتاب المقدس والخولاجي",
+  "Pijom: Agpeya, Holy Bible and Euchologion",
+  "Pijom : Agpeya, Sainte Bible et Euchologe"
+ ],
+ "skip": [
+  "انتقل إلى المحتوى",
+  "Skip to content",
+  "Aller au contenu"
+ ],
+ "langs": [
+  "اللغة",
+  "Language",
+  "Langue"
+ ],
+ "pause": [
+  "إيقاف الحركة",
+  "Pause motion",
+  "Arrêter l’animation"
+ ],
+ "play": [
+  "تشغيل الحركة",
+  "Play motion",
+  "Lancer l’animation"
+ ],
+ "alt_home": [
+  "الشاشة الرئيسية في بيجوم وفيها الصلاة الحالية",
+  "Pijom home screen with the current prayer",
+  "Écran d’accueil de Pijom avec la prière en cours"
+ ],
+ "home": [
+  "الرئيسية",
+  "Home",
+  "Accueil"
+ ],
+ "menu": [
+  "القائمة",
+  "Menu",
+  "Menu"
+ ],
+ "close": [
+  "إغلاق",
+  "Close",
+  "Fermer"
+ ],
+ "theme": [
+  "تبديل الوضع الفاتح والداكن",
+  "Switch between light and dark",
+  "Changer entre clair et sombre"
+ ],
+ "video_play": [
+  "شغّل الفيديو",
+  "Play the video",
+  "Lire la vidéo"
+ ],
+ "alt_audio": [
+  "مشغل الصوت في صلاة باكر",
+  "Audio player on the Prime prayer",
+  "Lecteur audio de la prière du matin"
+ ],
+ "alt_study": [
+  "شاشة «دراستي وتأملاتي» وفيها الآيات المظللة والملاحظات",
+  "Study Hub screen with highlighted verses and notes",
+  "Écran d’étude avec les versets surlignés et les notes"
+ ],
+ "more_news": [
+  "مقالات أخرى",
+  "More articles",
+  "Autres articles"
+ ],
+ "nf_h": [
+  "هذه الصفحة غير موجودة",
+  "This page does not exist",
+  "Cette page n’existe pas"
+ ],
+ "nf_p": [
+  "ربما تغيّر الرابط. ارجع إلى الصفحة الرئيسية.",
+  "The link may have changed. Go back to the home page.",
+  "Le lien a peut-être changé. Revenez à la page d’accueil."
+ ]
+}

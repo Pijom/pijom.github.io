@@ -1,0 +1,98 @@
+{
+ "features": {
+  "title": ["مميزات بيجوم: الأجبية والكتاب المقدس والخولاجي", "Pijom features: Agpeya, Bible, Euchologion", "Fonctions de Pijom : Agpeya, Bible, Euchologe"],
+  "desc": ["كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.", "Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Coptic calendar, prayer reminders and verse sharing.", "Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, le calendrier copte, les rappels de prière et le partage de versets."],
+  "h": ["كل ما في بيجوم", "Everything in Pijom", "Tout ce que contient Pijom"],
+  "p": ["ستة أقسام، من الصلاة إلى المشاركة.", "Six parts, from prayer to sharing.", "Six parties, de la prière au partage."],
+  "blocks": [
+   {"id": "agpeya", "shot": "agpeya",
+    "h": ["الأجبية", "Agpeya", "Agpeya"],
+    "p": ["كل صلوات السواعي، مقروءة ومسموعة.", "All the hours, to read and to hear.", "Toutes les heures, à lire et à écouter."],
+    "alt": ["صلاة من الأجبية داخل بيجوم", "An Agpeya prayer inside Pijom", "Une prière de l’Agpeya dans Pijom"],
+    "points": [
+     ["كل صلوات السواعي من باكر إلى نصف الليل، والستار، وصلوات أخرى لأوقات اليوم", "All the hours from Prime to Midnight, the Veil prayer, and other prayers for the day", "Toutes les heures, du matin à minuit, la prière du Voile et d’autres prières pour la journée"],
+     ["تنقّل سريع بين المقدمة والمزامير والإنجيل والقطع والختام", "Move quickly between introduction, psalms, Gospel, litanies and conclusion", "Passez vite de l’introduction aux psaumes, à l’Évangile, aux litanies et à la conclusion"],
+     ["تسجيلات تستمر والشاشة مغلقة", "Recordings that keep playing when the screen is off", "Des enregistrements qui continuent écran éteint"],
+     ["صلوات قبل القداس للكاهن والشماس، حسب اليوم", "Prayers before the Liturgy for the priest and the deacon, according to the day", "Les prières avant la liturgie pour le prêtre et le diacre, selon le jour"],
+     ["مزامير الكاهن عليها علامة، ومزاميرك المفضلة في مكان واحد", "The priest’s psalms are marked, and your favorite psalms are in one place", "Les psaumes du prêtre sont signalés, et vos psaumes favoris réunis au même endroit"]]},
+   {"id": "bible", "shot": "study",
+    "h": ["الكتاب المقدس", "Holy Bible", "Sainte Bible"],
+    "p": ["اقرأ، وادرس، وارجع إلى ما كتبته.", "Read, study, and return to what you wrote.", "Lisez, étudiez, et retrouvez ce que vous avez écrit."],
+    "alt": ["شاشة «دراستي وتأملاتي» وفيها الآيات المظللة والملاحظات", "Study Hub screen with highlighted verses and notes", "Écran d’étude avec les versets surlignés et les notes"],
+    "points": [
+     ["نزّل النسخة التي تختارها، ثم اقرأ بدون إنترنت", "Download the copy you choose, then read offline", "Téléchargez la version de votre choix, puis lisez hors ligne"],
+     ["ابحث عن السفر، أو تصفح العهدين والأسفار القانونية الثانية", "Search for a book, or browse both Testaments and the deuterocanonical books", "Cherchez un livre, ou parcourez les deux Testaments et les livres deutérocanoniques"],
+     ["تابع من آخر أصحاح توقفت عنده", "Continue from the last chapter you were reading", "Reprenez au dernier chapitre lu"],
+     ["ظلّل الآيات واكتب تأملاتك", "Highlight verses and write your reflections", "Surlignez des versets et écrivez vos méditations"],
+     ["كل ما ظللته وكتبته في «دراستي وتأملاتي»، مع البحث والترتيب", "Everything you highlighted and wrote is in one study screen, with search and sorting", "Tout ce que vous avez surligné et écrit est réuni sur un écran d’étude, avec recherche et tri"]]},
+   {"id": "euchologion", "cover": "book-euchologion", "beta": true,
+    "h": ["الخولاجي المقدس", "Holy Euchologion", "Saint Euchologe"],
+    "p": ["تابع القداس كلمة بكلمة.", "Follow the Liturgy word by word.", "Suivez la liturgie mot à mot."],
+    "alt": ["غلاف الخولاجي المقدس في بيجوم", "Cover of the Holy Euchologion in Pijom", "Couverture du Saint Euchologe dans Pijom"],
+    "points": [
+     ["القداس الباسيلي والغريغوري والكيرلسي، ورفع بخور عشية وباكر", "The liturgies of St. Basil, St. Gregory and St. Cyril, with the Raising of Incense for evening and morning", "Les liturgies de saint Basile, saint Grégoire et saint Cyrille, avec l’offrande de l’encens du soir et du matin"],
+     ["العربية، والقبطية بحروف عربية، جنبًا إلى جنب", "Arabic, and Coptic in Arabic letters, side by side", "L’arabe, et le copte en lettres arabes, côte à côte"],
+     ["قداس اليوم: القداس المقترح حسب التاريخ", "Today’s liturgy: the one suggested for the date", "La liturgie du jour : celle proposée selon la date"],
+     ["خريطة القداس تعرف منها أين أنت", "A Liturgy map that shows where you are", "Une carte de la liturgie qui montre où vous en êtes"],
+     ["شرح للطقوس: لماذا نصلي هذا؟", "Notes on the rites: why do we pray this?", "Des notes sur les rites : pourquoi prions-nous ainsi ?"]]},
+   {"id": "daily", "shot": "home",
+    "h": ["كل يوم", "Every day", "Chaque jour"],
+    "p": ["تقويم وتذكير ومتابعة.", "Calendar, reminders and progress.", "Calendrier, rappels et suivi."],
+    "alt": ["الشاشة الرئيسية في بيجوم وفيها الصلاة الحالية", "Pijom home screen with the current prayer", "Écran d’accueil de Pijom avec la prière en cours"],
+    "points": [
+     ["التقويم القبطي والميلادي معًا، بألوان الأصوام والأعياد", "Coptic and Gregorian dates together, with colors for fasts and feasts", "Dates coptes et grégoriennes ensemble, avec les couleurs des jeûnes et des fêtes"],
+     ["تذكير بكل صلاة، في موعدها أو في الوقت الذي تختاره", "A reminder for each prayer, at its hour or at a time you choose", "Un rappel pour chaque prière, à son heure ou à celle que vous choisissez"],
+     ["أيامك المتتالية، وعدد صلواتك وأصحاحاتك", "Your days in a row, and how many prayers and chapters you have read", "Vos jours consécutifs, et le nombre de prières et de chapitres lus"],
+     ["الصلاة الحالية وآخر قراءة في الشاشة الرئيسية", "The current prayer and your last reading on the home screen", "La prière en cours et votre dernière lecture sur l’écran d’accueil"],
+     ["التطبيق بالعربية والإنجليزية والفرنسية", "The app is in Arabic, English and French", "L’application est en arabe, en anglais et en français"]]},
+   {"id": "reading", "shot": "dark",
+    "h": ["قراءة تناسب عينيك", "Reading that suits your eyes", "Une lecture à votre goût"],
+    "p": ["غيّر الشكل كما تحب.", "Set the page the way you like it.", "Réglez la page comme vous l’aimez."],
+    "alt": ["إعدادات القراءة في الوضع الداكن", "Reading settings in dark mode", "Réglages de lecture en mode sombre"],
+    "points": [
+     ["نوع الخط وحجمه والمسافة بين السطور", "Font, text size and line spacing", "Police, taille du texte et interligne"],
+     ["إظهار التشكيل أو إخفاؤه أو تلوينه", "Show, hide or color the Arabic vowel marks", "Vocalisation arabe affichée, masquée ou colorée"],
+     ["الوضع الداكن، وألوان التطبيق", "Dark mode, and the colors of the app", "Mode sombre, et couleurs de l’application"],
+     ["الشاشة تبقى مضاءة وأنت تصلي", "The screen stays on while you pray", "L’écran reste allumé pendant la prière"],
+     ["أشكال مختلفة لأرقام الآيات", "Different styles for verse numbers", "Plusieurs styles pour les numéros de versets"]]},
+   {"id": "share", "shot": "share",
+    "h": ["شارك كلمة الله", "Share the word of God", "Partagez la parole de Dieu"],
+    "p": ["الآية تصبح صورة.", "A verse becomes a picture.", "Un verset devient une image."],
+    "alt": ["شاشة مشاركة آية كصورة", "Screen for sharing a verse as a picture", "Écran de partage d’un verset en image"],
+    "points": [
+     ["اختر خلفية من صور التطبيق", "Choose a background from the app’s pictures", "Choisissez un fond parmi les images de l’application"],
+     ["نص فاتح أو داكن حسب الصورة", "Light or dark text, to suit the picture", "Texte clair ou foncé, selon l’image"],
+     ["احفظ الصورة على هاتفك", "Save the picture on your phone", "Enregistrez l’image sur votre téléphone"],
+     ["أو شاركها مباشرة", "Or share it right away", "Ou partagez-la tout de suite"],
+     ["مناسبة لحالة WhatsApp ومجموعات الخدمة", "Good for a WhatsApp status and church groups", "Idéal pour un statut WhatsApp et les groupes de l’église"]]}
+  ]
+ },
+ "news": {
+  "title": ["الجديد في بيجوم: مقالات وتحديثات", "Pijom news: updates and articles", "Actualités de Pijom : nouveautés et articles"],
+  "desc": ["مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتقويم القبطي.", "An article with every Pijom update, and pieces on the Agpeya, the Euchologion and the Coptic calendar.", "Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe et le calendrier copte."],
+  "h": ["الجديد في بيجوم", "What’s new in Pijom", "Du nouveau dans Pijom"],
+  "p": ["مقال مع كل تحديث، وموضوعات عن الصلاة والكتب.", "An article with every update, and pieces on prayer and the books.", "Un article à chaque mise à jour, et des textes sur la prière et les livres."]
+ },
+ "about": {
+  "title": ["عن بيجوم: الاسم والقصة ومن وراءه", "About Pijom: the name, the story, who makes it", "À propos de Pijom : le nom, l’histoire, l’auteur"],
+  "desc": ["بيجوم كلمة قبطية تعني «الكتاب». مشروع روحي شخصي بدأ عام 2019 ليجمع كتب الصلاة والقراءة القبطية في تطبيق واحد مجاني.", "Pijom is Coptic for “the Book”. A personal spiritual project, begun in 2019, that gathers the Coptic books of prayer and reading in one free app.", "Pijom veut dire « le Livre » en copte. Un projet spirituel personnel, né en 2019, qui réunit les livres coptes de prière et de lecture dans une application gratuite."],
+  "h": ["عن بيجوم", "About Pijom", "À propos de Pijom"],
+  "p": ["مشروع روحي بدأ عام 2019.", "A spiritual project that began in 2019.", "Un projet spirituel né en 2019."]
+ },
+ "contact": {
+  "title": ["تواصل مع بيجوم", "Contact Pijom", "Contacter Pijom"],
+  "desc": ["اكتب لنا عن سؤال أو اقتراح أو خطأ وجدته في نص داخل تطبيق بيجوم.", "Write to us with a question, a suggestion, or a mistake you found in a text in the Pijom app.", "Écrivez-nous pour une question, une suggestion ou une erreur trouvée dans un texte de l’application Pijom."],
+  "h": ["تواصل معنا", "Contact us", "Contactez-nous"],
+  "p": ["سؤال، أو اقتراح، أو خطأ وجدته في نص.", "A question, a suggestion, or a mistake you found in a text.", "Une question, une suggestion, ou une erreur trouvée dans un texte."],
+  "mail_h": ["اكتب لنا على الإيميل", "Write us an email", "Écrivez-nous un e-mail"],
+  "mail_p": ["اضغط الزر فيفتح برنامج الإيميل عندك، والعنوان مكتوب جاهزًا.", "The button opens your email app with our address filled in.", "Le bouton ouvre votre messagerie, avec notre adresse déjà remplie."],
+  "mail_btn": ["أرسل إيميل", "Send an email", "Envoyer un e-mail"],
+  "mail_subject": ["رسالة من موقع بيجوم", "Message from the Pijom website", "Message depuis le site de Pijom"],
+  "mail": ["الإيميل", "Email", "E-mail"],
+  "tips_h": ["ما يساعدنا على الرد", "What helps us answer", "Ce qui nous aide à répondre"],
+  "tips": [
+   ["خطأ في نص أو ترجمة: اسم الكتاب والجزء، والكلمة كما تراها", "A mistake in a text or translation: the book, the part, and the word as you see it", "Une erreur dans un texte ou une traduction : le livre, la partie, et le mot tel que vous le voyez"],
+   ["مشكلة في التطبيق: نوع الموبايل، وما حدث قبلها", "A problem in the app: your phone model, and what happened just before", "Un problème dans l’application : le modèle du téléphone, et ce qui s’est passé juste avant"],
+   ["اقتراح: ما الذي تحتاجه في صلاتك أو قراءتك", "A suggestion: what you need when you pray or read", "Une suggestion : ce dont vous avez besoin pour prier ou lire"]]
+ }
+}

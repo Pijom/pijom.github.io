@@ -1,91 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pijom — Agpeya, Bible, Liturgy</title>
-  <style>
-    :root {
-      --bg: #faf9f6;
-      --surface: #ffffff;
-      --text: #1f2428;
-      --muted: #586069;
-      --accent: #7a2e2e;
-      --border: #e5e2dc;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141517;
-        --surface: #1d1f23;
-        --text: #eceef0;
-        --muted: #a1a8b0;
-        --accent: #d98276;
-        --border: #2e3238;
-      }
-    }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px 16px;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-    }
-    main {
-      max-width: 560px;
-      width: 100%;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 36px 28px;
-      text-align: center;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-    }
-    h1 {
-      margin: 0 0 8px;
-      color: var(--accent);
-      font-size: 1.9rem;
-    }
-    p {
-      margin: 0 0 20px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 24px;
-    }
-    a.btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: 1px solid var(--accent);
-      color: var(--accent);
-    }
-    a.btn.primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بيجوم: تطبيق الأجبية والكتاب المقدس والخولاجي</title>
+<meta name="description" content="تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.">
+<link rel="canonical" href="https://pijom.github.io/">
+<link rel="alternate" hreflang="ar" href="https://pijom.github.io/">
+<link rel="alternate" hreflang="en" href="https://pijom.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://pijom.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pijom">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="بيجوم: تطبيق الأجبية والكتاب المقدس والخولاجي">
+<meta property="og:description" content="تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.">
+<meta property="og:url" content="https://pijom.github.io/">
+<meta property="og:image" content="https://pijom.github.io/assets/img/share-ar.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3a0a10">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-256.png">
+<link rel="preload" href="/assets/fonts/ElMessiri-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/img/light-day.webp" as="image">
+<script>(d=>{let m;try{m=localStorage.theme}catch{}d.dataset.theme=m||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="/assets/site.css?631e60b8">
+<script src="/assets/site.js?631e60b8" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Pijom", "alternateName": ["بيجوم", "ⲡⲓϫⲱⲙ", "Pijom: Agpeya, Bible, Liturgy"], "description": "تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.", "url": "https://pijom.github.io/", "image": "https://pijom.github.io/assets/img/share-ar.jpg", "installUrl": "https://play.google.com/store/apps/details?id=com.george.newagbia2020", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "inLanguage": ["ar", "en", "fr"], "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "GN Apps Studio", "url": "https://pijom.github.io/", "sameAs": ["https://www.facebook.com/pijomapp/"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "شاهد بيجوم في نصف دقيقة", "description": "جولة سريعة داخل التطبيق: الصلوات، والقراءة، والاستماع، ومشاركة الآيات.", "thumbnailUrl": "https://pijom.github.io/assets/img/video-ar.webp", "contentUrl": "https://pijom.github.io/assets/video/pijom-ar.mp4", "uploadDate": "2026-12-23T00:00:00Z", "duration": "PT33S", "inLanguage": "ar"}</script>
 </head>
-<body>
-  <main>
-    <h1>Pijom</h1>
-    <p>A free, ad-free, non-profit companion for Coptic Orthodox prayer, the Holy Bible, and liturgy.</p>
-    <p dir="rtl">رفيق مجاني وخالٍ من الإعلانات للصلاة القبطية الأرثوذكسية والكتاب المقدس والكتب الطقسية.</p>
-    <p lang="fr">Un compagnon gratuit et sans publicité pour la prière copte orthodoxe, la Sainte Bible et la liturgie.</p>
-    <div class="links">
-      <a class="btn primary" href="./privacy.html">Privacy Policy · سياسة الخصوصية · Confidentialité</a>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.george.newagbia2020" target="_blank" rel="noopener noreferrer">Google Play</a>
-    </div>
-  </main>
+<body class="home">
+<a class="skip" href="#main-ar">انتقل إلى المحتوى</a>
+<header class="bar">
+<a class="brand" href="/" aria-label="Pijom, الرئيسية"><img src="/assets/img/logo.png" width="96" height="96" alt=""><span class="cop" lang="cop">ⲡⲓϫⲱⲙ</span></a>
+<nav class="tabs" aria-label="القائمة"><a href="/features/">المميزات</a><a href="/news/">الجديد</a><a href="/about/">عن بيجوم</a><a href="/contact/">تواصل معنا</a></nav>
+<details class="lang"><summary aria-label="اللغة: العربية"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg><span>العربية</span><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><a href="/" hreflang="ar" lang="ar" aria-current=true>العربية</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></div></details>
+<button class="round theme" type="button" aria-label="تبديل الوضع الفاتح والداكن"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
+<a class="btn small" href="https://play.google.com/store/apps/details?id=com.george.newagbia2020&amp;hl=ar&amp;referrer=utm_source%3Dpijom.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dheader_ar">نزّل التطبيق</a>
+<button class="round open-menu" type="button" aria-label="القائمة"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg></button>
+</header>
+<dialog class="menu" aria-label="القائمة">
+<div class="menu-top"><a class="brand" href="/" aria-label="Pijom, الرئيسية"><img src="/assets/img/logo.png" width="96" height="96" alt=""><span class="cop" lang="cop">ⲡⲓϫⲱⲙ</span></a><button class="round close-menu" type="button" aria-label="إغلاق"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button></div>
+<nav><a href="/features/">المميزات<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a><a href="/news/">الجديد<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a><a href="/about/">عن بيجوم<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a><a href="/contact/">تواصل معنا<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a><a href="/privacy.html#ar">سياسة الخصوصية<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a></nav>
+<div class="menu-tools"><div class="menu-langs"><a href="/" hreflang="ar" lang="ar" aria-current=true>العربية</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></div><button class="round theme" type="button" aria-label="تبديل الوضع الفاتح والداكن"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button></div>
+<a class="btn " href="https://play.google.com/store/apps/details?id=com.george.newagbia2020&amp;hl=ar&amp;referrer=utm_source%3Dpijom.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dmenu_ar">نزّل بيجوم مجانًا</a>
+</dialog>
+<main id="main-ar">
+<section class="hero">
+<div class="lights"><img class="light on" src="/assets/img/light-day.webp" width="1600" height="900" alt="" fetchpriority="high"><img class="light" data-src="/assets/img/light-sunset.webp" width="1600" height="900" alt=""><img class="light" data-src="/assets/img/light-night.webp" width="1600" height="900" alt=""><img class="light" data-src="/assets/img/light-dawn.webp" width="1600" height="900" alt=""></div>
+<canvas data-dust="70" aria-hidden="true"></canvas>
+<div class="words"><h1>صلواتك وكتابك المقدس في تطبيق واحد</h1><p>بيجوم تطبيق قبطي أرثوذكسي للأجبية والكتاب المقدس والخولاجي والتقويم القبطي. مجاني، وبلا إعلانات.</p>
+<div class="acts"><a class="btn " href="https://play.google.com/store/apps/details?id=com.george.newagbia2020&amp;hl=ar&amp;referrer=utm_source%3Dpijom.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dhero_ar">نزّل بيجوم مجانًا</a><a class="btn ghost" href="#video"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>شاهد الفيديو</a></div>
+<small>لأندرويد من Google Play</small></div>
+<div class="phone"><img src="/assets/img/app-home-ar.webp" width="600" height="1300" alt="الشاشة الرئيسية في بيجوم وفيها الصلاة الحالية"></div>
+<button class="round pause" type="button" aria-label="إيقاف الحركة" data-play="تشغيل الحركة" data-pause="إيقاف الحركة"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></svg><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></button>
+</section>
+
+<section class="band mid" id="video">
+<h2>شاهد بيجوم في نصف دقيقة</h2><p class="lead">جولة سريعة داخل التطبيق: الصلوات، والقراءة، والاستماع، ومشاركة الآيات.</p>
+<div class="video"><video controls playsinline preload="none" poster="/assets/img/video-ar.webp" width="1280" height="720" src="/assets/video/pijom-ar.mp4"></video>
+<button class="play" type="button" aria-label="شغّل الفيديو"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></button></div>
+</section>
+
+<section class="opening"><div class="pin">
+<div class="words"><h2>بيجوم يعني «الكتاب»</h2><p class="lead">الاسم من اللغة القبطية. بدأ بيجوم عام 2019 كمشروع روحي شخصي، ليجمع كتب الصلاة والقراءة في مكان واحد قريب منك.</p><a class="btn ghost" href="/about/">اعرف قصة بيجوم</a></div>
+<div class="stage" aria-hidden="true"><canvas data-dust="0"></canvas><div class="book">
+<div class="back"></div><div class="pages"></div>
+<div class="leaf l3"><div></div><div><span class="cop">ⲡⲓϫⲱⲙ</span></div></div><div class="leaf l2"><div></div><div></div></div>
+<div class="leaf l1"><div></div><div></div></div>
+<div class="cover"><img src="/assets/img/book-agpeya.webp" width="640" height="960" alt="" loading="lazy" decoding="async"><div></div></div>
+<div class="glow"></div></div>
+<div class="rise"><div class="phone"><img src="/assets/img/app-home-ar.webp" width="600" height="1300" alt="" loading="lazy" decoding="async"></div></div></div>
+</div></section>
+
+<section class="band mid paper">
+<h2>ثلاثة كتب في جيبك</h2>
+<ul class="books"><li><div class="vol"><div><img src="/assets/img/hour-prime.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"></div><img src="/assets/img/book-agpeya.webp" width="640" height="960" alt="" loading="lazy" decoding="async"></div><div><h3><a href="/features/#agpeya">الأجبية</a></h3><p>كل صلوات السواعي من باكر إلى نصف الليل، مقروءة ومسموعة، ومعها صلوات قبل القداس.</p></div></li><li><div class="vol"><div><img src="/assets/img/lectern.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"></div><img src="/assets/img/book-bible.webp" width="640" height="960" alt="" loading="lazy" decoding="async"></div><div><h3><a href="/features/#bible">الكتاب المقدس</a></h3><p>ابحث عن السفر، واقرأ بدون إنترنت، وظلّل واكتب، ثم تابع من حيث توقفت.</p></div></li><li><div class="vol"><div><img src="/assets/img/altar.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"></div><img src="/assets/img/book-euchologion.webp" width="640" height="960" alt="" loading="lazy" decoding="async"></div><div><h3><a href="/features/#euchologion">الخولاجي المقدس</a></h3><p>القداس الباسيلي والغريغوري والكيرلسي ورفع البخور، بالعربية والقبطية جنبًا إلى جنب.</p><span class="beta">نسخة تجريبية</span></div></li></ul>
+</section>
+
+<section class="band mid show">
+<h2>كل يوم مع بيجوم</h2>
+<div class="daily"><ul><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></svg><h3>استمع إلى الصلوات</h3><p>صلوات السواعي مسجلة، ويستمر الصوت والشاشة مغلقة.</p></li><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11-6 6v3h9l3-3" /> <path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" /></svg><h3>ظلّل واكتب تأملك</h3><p>آياتك وملاحظاتك في مكان واحد، مع البحث والترتيب.</p></li></ul>
+<div class="phones"><div class="phone"><img src="/assets/img/app-audio-ar.webp" width="600" height="1300" alt="مشغل الصوت في صلاة باكر" loading="lazy" decoding="async"></div><div class="phone"><img src="/assets/img/app-study-ar.webp" width="600" height="1300" alt="شاشة «دراستي وتأملاتي» وفيها الآيات المظللة والملاحظات" loading="lazy" decoding="async"></div></div>
+<ul><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="M8 13h.01" /> <path d="M12 13h.01" /> <path d="M16 13h.01" /> <path d="M8 17h.01" /> <path d="M12 17h.01" /> <path d="M16 17h.01" /></svg><h3>التقويم القبطي</h3><p>التاريخ القبطي والميلادي معًا، بألوان الأصوام والأعياد.</p></li><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></svg><h3>تذكير بكل صلاة</h3><p>في موعدها، أو في الوقت الذي تختاره.</p></li></ul></div>
+<a class="more" href="/features/">كل المميزات<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a>
+</section>
+
+<section class="band leather">
+<h2>مجاني، وبلا إعلانات، وبلا حساب</h2>
+<ul class="facts"><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M4.929 4.929 19.07 19.071" /></svg><h3>بلا إعلانات</h3><p>لا شيء يقطع صلاتك.</p></li><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="17" x2="22" y1="8" y2="13" /> <line x1="22" x2="17" y1="8" y2="13" /></svg><h3>بلا حساب</h3><p>ملاحظاتك وسجل قراءتك يبقيان على جهازك.</p></li><li><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01" /> <path d="M8.5 16.429a5 5 0 0 1 7 0" /> <path d="M5 12.859a10 10 0 0 1 5.17-2.69" /> <path d="M19 12.859a10 10 0 0 0-2.007-1.523" /> <path d="M2 8.82a15 15 0 0 1 4.177-2.643" /> <path d="M22 8.82a15 15 0 0 0-11.288-3.764" /> <path d="m2 2 20 20" /></svg><h3>بدون إنترنت</h3><p>نزّل ما تحتاجه مرة واحدة، ثم اقرأ في أي مكان.</p></li></ul>
+</section>
+
+<section class="band">
+<div class="row"><h2>الجديد في بيجوم</h2><a class="more" href="/news/">كل المقالات<svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></a></div>
+<div class="cards"><a class="card lead" href="/news/euchologion-beta/"><img src="/assets/img/altar.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"><div><time datetime="2026-12-23">23 ديسمبر 2026</time><h3>الخولاجي في بيجوم، نسخة تجريبية</h3><p>تابع القداس بالعربية والقبطية جنبًا إلى جنب، وافتح خريطة القداس لتعرف أين أنت.</p></div></a><a class="card" href="/news/coptic-calendar/"><img src="/assets/img/hour-vespers.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"><div><time datetime="2026-12-23">23 ديسمبر 2026</time><h3>التقويم القبطي داخل التطبيق</h3><p>التاريخان معًا، ولون لكل صوم وعيد.</p></div></a><a class="card" href="/news/agpeya-hours/"><img src="/assets/img/hour-prime.webp" width="1344" height="756" alt="" loading="lazy" decoding="async"><div><time datetime="2026-12-23">23 ديسمبر 2026</time><h3>متى تُصلّى سواعي الأجبية؟</h3><p>موعد كل ساعة، وما تذكّرنا به.</p></div></a></div>
+</section>
+
+<section class="band paper"><div class="faq"><h2>أسئلة شائعة</h2><div><details open><summary>هل بيجوم مجاني فعلًا؟</summary><p>نعم، كله مجاني وبلا إعلانات.</p></details><details><summary>هل يعمل بدون إنترنت؟</summary><p>نعم. نصوص الأجبية موجودة في التطبيق من البداية. أما نسخ الكتاب المقدس والتسجيلات الصوتية فتنزّلها مرة واحدة، ثم تستخدمها بدون اتصال.</p></details><details><summary>بأي لغات تتوفر الصلوات؟</summary><p>التطبيق وصلوات الأجبية بالعربية والإنجليزية والفرنسية. والخولاجي بالعربية والقبطية.</p></details><details><summary>هل يوجد بيجوم لآيفون؟</summary><p>بيجوم متاح حاليًا لأندرويد فقط، من Google Play.</p></details><details><summary>ما هي الأجبية؟</summary><p>كتاب صلوات السواعي في الكنيسة القبطية الأرثوذكسية. لكل ساعة من اليوم صلاة فيها مزامير وإنجيل وقطع، وتذكّرنا بحدث في حياة السيد المسيح أو الكنيسة.</p></details></div></div></section>
+
+<section class="end">
+<img src="/assets/img/hour-none.webp" width="1344" height="756" alt="" loading="lazy" decoding="async">
+<div><h2>نزّل بيجوم وابدأ اليوم</h2><a class="btn " href="https://play.google.com/store/apps/details?id=com.george.newagbia2020&amp;hl=ar&amp;referrer=utm_source%3Dpijom.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dhome_ar">نزّل بيجوم مجانًا</a><p>أكثر من 10 آلاف تنزيل على Google Play. صلّوا لأجلنا.</p></div>
+</section>
+</main>
+<footer class="foot">
+<nav><a href="/features/">المميزات</a><a href="/news/">الجديد</a><a href="/about/">عن بيجوم</a><a href="/contact/">تواصل معنا</a><a href="/privacy.html#ar">سياسة الخصوصية</a><a href="https://www.facebook.com/pijomapp/">Facebook</a></nav>
+<div><span>تطبيق قبطي أرثوذكسي للصلاة والقراءة</span><span>© 2026 GN Apps Studio</span></div>
+</footer>
 </body>
 </html>
