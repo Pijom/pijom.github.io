@@ -19,7 +19,7 @@
 @font-face{font-family:Cairo;src:url(fonts/Cairo-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Cairo;src:url(fonts/Cairo-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Messiri;src:url(fonts/ElMessiri-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Coptic;src:url(fonts/NotoSansCoptic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Coptic;src:url(fonts/CSUAvvaShenouda-Regular.woff2) format("woff2");size-adjust:125%;font-display:swap}
 
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:6rem;background:var(--bg);-webkit-text-size-adjust:100%}
