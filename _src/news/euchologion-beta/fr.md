@@ -4,7 +4,7 @@ date: 2026-12-23
 order: 1
 image: altar
 
-Le Saint Euchologe est désormais le troisième livre de Pijom, à côté de l’Agpeya et de la Sainte Bible. Il est en version bêta, et nous continuons à le relire.
+Le Saint Euchologe est le troisième livre de Pijom, à côté de l’Agpeya et de la Sainte Bible. Il est en version bêta, et nous continuons à le relire.
 
 ## Ce qu’il contient aujourd’hui
 - Les liturgies de saint Basile, saint Grégoire et saint Cyrille
@@ -12,7 +12,7 @@ Le Saint Euchologe est désormais le troisième livre de Pijom, à côté de l�
 - Des notes qui expliquent les rites
 
 ## L’arabe et le copte côte à côte
-Vous choisissez les langues affichées et leur ordre, et chaque ligne reste en face de son équivalent. Le copte est écrit en lettres arabes, pour faciliter la lecture aux arabophones. Vous voyez aussi qui prie chaque partie : le prêtre, le diacre ou le peuple.
+Vous choisissez les langues affichées et leur ordre, et chaque ligne reste en face de son équivalent. Le copte est là [dans ses propres lettres](/fr/news/coptic-letters/), et en lettres arabes pour la liturgie de saint Basile et l’offrande de l’encens. Vous voyez aussi qui prie chaque partie : le prêtre, le diacre ou le peuple.
 
 ## La carte de la liturgie
 Ouvrez la carte pour voir toutes les parties de la liturgie et où vous en êtes. Une touche suffit pour aller à une autre partie.

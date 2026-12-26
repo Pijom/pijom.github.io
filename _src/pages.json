@@ -1,9 +1,9 @@
 {
  "features": {
-  "title": ["مميزات بيجوم: الأجبية والكتاب المقدس والخولاجي", "Pijom features: Agpeya, Bible, Euchologion", "Fonctions de Pijom : Agpeya, Bible, Euchologe"],
-  "desc": ["كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.", "Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Coptic calendar, prayer reminders and verse sharing.", "Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, le calendrier copte, les rappels de prière et le partage de versets."],
+  "title": ["مميزات بيجوم: الأجبية والإنجيل والخولاجي والإبصلمودية", "Pijom features: Agpeya, Bible, Liturgy, Psalmody", "Fonctions de Pijom : Agpeya, Bible, liturgie, psalmodie"],
+  "desc": ["كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والإبصلمودية، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.", "Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar, prayer reminders and verse sharing.", "Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte, les rappels de prière et le partage de versets."],
   "h": ["كل ما في بيجوم", "Everything in Pijom", "Tout ce que contient Pijom"],
-  "p": ["ستة أقسام، من الصلاة إلى المشاركة.", "Six parts, from prayer to sharing.", "Six parties, de la prière au partage."],
+  "p": ["سبعة أقسام، من الصلاة إلى المشاركة.", "Seven parts, from prayer to sharing.", "Sept parties, de la prière au partage."],
   "blocks": [
    {"id": "agpeya", "shot": "agpeya",
     "h": ["الأجبية", "Agpeya", "Agpeya"],
@@ -30,10 +30,19 @@
     "p": ["تابع القداس كلمة بكلمة.", "Follow the Liturgy word by word.", "Suivez la liturgie mot à mot."],
     "points": [
      ["القداس الباسيلي والغريغوري والكيرلسي، ورفع بخور عشية وباكر", "The liturgies of St. Basil, St. Gregory and St. Cyril, with the Raising of Incense for evening and morning", "Les liturgies de saint Basile, saint Grégoire et saint Cyrille, avec l’offrande de l’encens du soir et du matin"],
-     ["العربية، والقبطية بحروف عربية، جنبًا إلى جنب", "Arabic, and Coptic in Arabic letters, side by side", "L’arabe, et le copte en lettres arabes, côte à côte"],
+     ["العربية والقبطية جنبًا إلى جنب، والقبطية بحروفها أو بحروف عربية", "Arabic beside Coptic, in Coptic script or in Arabic letters", "L’arabe à côté du copte, en écriture copte ou en lettres arabes"],
      ["قداس اليوم: القداس المقترح حسب التاريخ", "Today’s liturgy: the one suggested for the date", "La liturgie du jour : celle proposée selon la date"],
      ["خريطة القداس تعرف منها أين أنت", "A Liturgy map that shows where you are", "Une carte de la liturgie qui montre où vous en êtes"],
      ["شرح للطقوس: لماذا نصلي هذا؟", "Notes on the rites: why do we pray this?", "Des notes sur les rites : pourquoi prions-nous ainsi ?"]]},
+   {"id": "psalmody", "cover": "book-psalmody", "beta": true,
+    "h": ["الإبصلمودية", "Psalmody", "Psalmodie"],
+    "p": ["التسبحة السنوية والكيهكية في مكان واحد.", "The Annual and Kiahk praises in one place.", "Les louanges annuelles et de Kiahk au même endroit."],
+    "points": [
+     ["تسبحة عشية ونصف الليل وباكر، وملحق رفع البخور", "Vespers, Midnight and Morning praise, with the Raising of Incense supplement", "Les louanges des vêpres, de minuit et du matin, avec le supplément de l’offrande de l’encens"],
+     ["سهرات كيهك: سبعة وأربعة، والتفاسير والمدايح", "The Kiahk vigils: Seven and Four, with commentaries and praises", "Les veillées de Kiahk : Sept et Quatre, avec commentaires et louanges"],
+     ["تسبحة اليوم: ما يُقال حسب التاريخ", "Today’s praise: what is said on the date you choose", "La louange du jour : ce qui se dit à la date choisie"],
+     ["العربية والقبطية جنبًا إلى جنب", "Arabic beside Coptic", "L’arabe à côté du copte"],
+     ["خريطة للتسبحة، وكل قطعة وحدها", "A map of the praise, and each piece on its own", "Un plan de la louange, et chaque pièce à part"]]},
    {"id": "daily", "shot": "home",
     "h": ["كل يوم", "Every day", "Chaque jour"],
     "p": ["تقويم وتذكير ومتابعة.", "Calendar, reminders and progress.", "Calendrier, rappels et suivi."],
@@ -68,7 +77,7 @@
  },
  "news": {
   "title": ["الجديد في بيجوم: مقالات وتحديثات", "Pijom news: updates and articles", "Actualités de Pijom : nouveautés et articles"],
-  "desc": ["مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتقويم القبطي.", "An article with every Pijom update, and pieces on the Agpeya, the Euchologion and the Coptic calendar.", "Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe et le calendrier copte."],
+  "desc": ["مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتسبحة والتقويم القبطي.", "An article with every Pijom update, and pieces on the Agpeya, the Euchologion, the Psalmody and the Coptic calendar.", "Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe, la Psalmodie et le calendrier copte."],
   "h": ["الجديد في بيجوم", "What’s new in Pijom", "Du nouveau dans Pijom"],
   "p": ["مقال مع كل تحديث، وموضوعات عن الصلاة والكتب.", "An article with every update, and pieces on prayer and the books.", "Un article à chaque mise à jour, et des textes sur la prière et les livres."]
  },
@@ -95,15 +104,15 @@
    ["اقتراح: ما الذي تحتاجه في صلاتك أو قراءتك", "A suggestion: what you need when you pray or read", "Une suggestion : ce dont vous avez besoin pour prier ou lire"]]
  },
  "faq": {
-  "title": ["أسئلة عن بيجوم والأجبية والخولاجي", "Questions about Pijom, the Agpeya and the Euchologion", "Questions sur Pijom, l’Agpeya et l’Euchologe"],
-  "desc": ["ما هو بيجوم؟ هل هو مجاني؟ هل يعمل بدون إنترنت؟ وما هي الأجبية والخولاجي؟ إجابات قصيرة.", "What is Pijom? Is it free? Does it work offline? What are the Agpeya and the Euchologion? Short answers.", "Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya et l’Euchologe ? Réponses courtes."],
+  "title": ["أسئلة عن بيجوم والأجبية والخولاجي والإبصلمودية", "Questions about Pijom and the Coptic prayer books", "Questions sur Pijom et les livres de prière coptes"],
+  "desc": ["ما هو بيجوم؟ هل هو مجاني؟ هل يعمل بدون إنترنت؟ وما هي الأجبية والخولاجي والإبصلمودية؟ إجابات قصيرة.", "What is Pijom? Is it free? Does it work offline? What are the Agpeya, the Euchologion and the Psalmody? Short answers.", "Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya, l’Euchologe et la Psalmodie ? Réponses courtes."],
   "h": ["أسئلة شائعة", "Questions people ask", "Questions fréquentes"],
   "p": ["عن التطبيق، وعن الكتب التي فيه.", "About the app, and the books inside it.", "Sur l’application, et sur les livres qu’elle contient."]
  },
  "facts": [
   [["الاسم", "Name", "Nom"], ["بيجوم (ⲡⲓϫⲱⲙ)", "Pijom (ⲡⲓϫⲱⲙ, بيجوم)", "Pijom (ⲡⲓϫⲱⲙ, بيجوم)"]],
   [["النوع", "What it is", "Ce que c’est"], ["تطبيق قبطي أرثوذكسي للصلاة والقراءة", "A Coptic Orthodox app for prayer and reading", "Une application copte orthodoxe pour prier et lire"]],
-  [["الكتب", "Books", "Livres"], ["الأجبية، والكتاب المقدس، والخولاجي المقدس (نسخة تجريبية)", "Agpeya, Holy Bible, Holy Euchologion (beta)", "Agpeya, Sainte Bible, Saint Euchologe (bêta)"]],
+  [["الكتب", "Books", "Livres"], ["الأجبية، والكتاب المقدس، والخولاجي المقدس (نسخة تجريبية)، والإبصلمودية (نسخة تجريبية)", "Agpeya, Holy Bible, Holy Euchologion (beta), Psalmody (beta)", "Agpeya, Sainte Bible, Saint Euchologe (bêta), Psalmodie (bêta)"]],
   [["لغات التطبيق", "App languages", "Langues"], ["العربية والإنجليزية والفرنسية", "Arabic, English, French", "Arabe, anglais, français"]],
   [["يعمل على", "Works on", "Fonctionne sur"], ["أندرويد", "Android", "Android"]],
   [["السعر", "Price", "Prix"], ["مجاني، بلا إعلانات", "Free, with no ads", "Gratuit, sans publicité"]],

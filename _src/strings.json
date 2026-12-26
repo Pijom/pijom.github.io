@@ -40,9 +40,9 @@
   "Vos prières et votre Bible dans une seule application"
  ],
  "hero_p": [
-  "بيجوم تطبيق قبطي أرثوذكسي للأجبية والكتاب المقدس والخولاجي والتقويم القبطي. مجاني، وبلا إعلانات.",
-  "Pijom is a Coptic Orthodox app for the Agpeya, the Holy Bible, the Euchologion and the Coptic calendar. Free, with no ads.",
-  "Pijom est une application copte orthodoxe pour l’Agpeya, la Sainte Bible, l’Euchologe et le calendrier copte. Gratuite et sans publicité."
+  "بيجوم تطبيق قبطي أرثوذكسي للأجبية والكتاب المقدس والخولاجي والإبصلمودية والتقويم القبطي. مجاني، وبلا إعلانات.",
+  "Pijom is a Coptic Orthodox app for the Agpeya, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. Free, with no ads.",
+  "Pijom est une application copte orthodoxe pour l’Agpeya, la Sainte Bible, l’Euchologe, la Psalmodie et le calendrier copte. Gratuite et sans publicité."
  ],
  "hero_more": [
   "شاهد الفيديو",
@@ -75,9 +75,9 @@
   "Lire l’histoire de Pijom"
  ],
  "three_h": [
-  "ثلاثة كتب في جيبك",
-  "Three books in your pocket",
-  "Trois livres dans votre poche"
+  "أربعة كتب في جيبك",
+  "Four books in your pocket",
+  "Quatre livres dans votre poche"
  ],
  "ag": [
   "الأجبية",
@@ -109,6 +109,8 @@
   "The liturgies of St. Basil, St. Gregory and St. Cyril and the Raising of Incense, Arabic beside Coptic.",
   "Les liturgies de saint Basile, saint Grégoire et saint Cyrille et l’offrande de l’encens, arabe et copte côte à côte."
  ],
+ "ps": ["الإبصلمودية", "Psalmody", "Psalmodie"],
+ "ps_p": ["التسبحة السنوية والكيهكية، وتسبحة اليوم حسب التاريخ، بالعربية والقبطية.", "The Annual and Kiahk praises, with today’s praise chosen by date, in Arabic and Coptic.", "Les louanges annuelles et de Kiahk, et la louange du jour selon la date, en arabe et en copte."],
  "beta": [
   "نسخة تجريبية",
   "Beta",
@@ -270,14 +272,14 @@
   "Une application copte orthodoxe pour prier et lire"
  ],
  "a2": [
-  "نعم. نصوص الأجبية موجودة في التطبيق من البداية. أما نسخ الكتاب المقدس والتسجيلات الصوتية فتنزّلها مرة واحدة، ثم تستخدمها بدون اتصال.",
-  "Yes. The Agpeya texts come with the app. Bible copies and recordings are downloaded once, then work without a connection.",
-  "Oui. Les textes de l’Agpeya sont inclus dans l’application. Les Bibles et les enregistrements se téléchargent une fois, puis fonctionnent sans connexion."
+  "نعم. نصوص الأجبية موجودة في التطبيق من البداية. أما نسخ الكتاب المقدس والخولاجي والإبصلمودية والتسجيلات الصوتية فتنزّلها مرة واحدة، ثم تستخدمها بدون اتصال.",
+  "Yes. The Agpeya texts come with the app. Bible copies, the Euchologion, the Psalmody and the recordings are downloaded once, then work without a connection.",
+  "Oui. Les textes de l’Agpeya sont inclus dans l’application. Les Bibles, l’Euchologe, la Psalmodie et les enregistrements se téléchargent une fois, puis fonctionnent sans connexion."
  ],
  "a3": [
-  "التطبيق وصلوات الأجبية بالعربية والإنجليزية والفرنسية. والخولاجي بالعربية والقبطية.",
-  "The app and the Agpeya are in Arabic, English and French. The Euchologion is in Arabic and Coptic.",
-  "L’application et l’Agpeya sont en arabe, en anglais et en français. L’Euchologe est en arabe et en copte."
+  "التطبيق وصلوات الأجبية بالعربية والإنجليزية والفرنسية. والخولاجي والإبصلمودية بالعربية والقبطية.",
+  "The app and the Agpeya are in Arabic, English and French. The Euchologion and the Psalmody are in Arabic and Coptic.",
+  "L’application et l’Agpeya sont en arabe, en anglais et en français. L’Euchologe et la Psalmodie sont en arabe et en copte."
  ],
  "a4": [
   "بيجوم متاح حاليًا لأندرويد فقط، من Google Play.",
@@ -290,14 +292,14 @@
   "Le livre des heures de l’Église copte orthodoxe. Chaque heure du jour a sa prière, avec des psaumes, un Évangile et des litanies, et rappelle un événement de la vie du Christ ou de l’Église."
  ],
  "title": [
-  "بيجوم: تطبيق الأجبية والكتاب المقدس والخولاجي",
-  "Pijom: Agpeya, Bible and Coptic Liturgy App",
-  "Pijom : Agpeya, Bible et liturgie copte"
+  "بيجوم: الأجبية والكتاب المقدس والخولاجي والإبصلمودية",
+  "Pijom: Agpeya, Bible, Coptic Liturgy & Psalmody App",
+  "Pijom : Agpeya, Bible, liturgie et psalmodie coptes"
  ],
  "desc": [
-  "تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.",
-  "Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion and the Coptic calendar. No ads, no account.",
-  "Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe et le calendrier copte. Sans publicité ni compte."
+  "تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والإبصلمودية، والتقويم القبطي. بلا إعلانات وبلا حساب.",
+  "Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.",
+  "Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe, la Psalmodie et le calendrier copte. Sans publicité."
  ],
  "sharealt": [
   "بيجوم: الأجبية والكتاب المقدس والخولاجي",

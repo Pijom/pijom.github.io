@@ -6,7 +6,22 @@
  "light-sunset": {"file": "coptic-prayer-book-sunset"},
  "light-night": {"file": "coptic-prayer-book-night"},
  "light-dawn": {"file": "coptic-prayer-book-dawn"},
- "lectern": {"file": "coptic-book-on-lectern"},
+ "lectern": {"file": "coptic-book-on-lectern", "alt": [
+  "كتاب بغلاف جلدي أحمر عليه صليب قبطي ذهبي، على منجلية خشبية أمام هيكل كنيسة",
+  "A red leather book with a gold Coptic cross, on a carved lectern before the sanctuary of a church",
+  "Un livre de cuir rouge orné d’une croix copte dorée, sur un lutrin sculpté devant le sanctuaire d’une église"]},
+ "psalmody": {"file": "annual-and-kiahk-psalmody-books", "alt": [
+  "غلافا الإبصلمودية في بيجوم: السنوية بجلد أخضر والكيهكية بجلد أزرق، وعلى كل منهما صليب قبطي ذهبي",
+  "The two Psalmody covers in Pijom: Annual in green leather and Kiahk in blue, each with a gold Coptic cross",
+  "Les deux couvertures de la Psalmodie dans Pijom : l’annuelle en cuir vert, celle de Kiahk en cuir bleu, avec une croix copte dorée"]},
+ "four-books": {"file": "pijom-four-coptic-books", "alt": [
+  "أغلفة الكتب الأربعة في بيجوم: الأجبية والكتاب المقدس والخولاجي والإبصلمودية",
+  "Covers of the four books in Pijom: Agpeya, Holy Bible, Euchologion and Psalmody",
+  "Couvertures des quatre livres de Pijom : Agpeya, Sainte Bible, Euchologe et Psalmodie"]},
+ "virgins": {"file": "wise-virgins-with-lamps-midnight", "alt": [
+  "خمس عذارى حكيمات يحملن مصابيح مضاءة في الليل، وضوء الفجر يبدأ في الأفق",
+  "The five wise virgins holding lit lamps at night, with dawn beginning on the horizon",
+  "Les cinq vierges sages tenant leurs lampes allumées dans la nuit, l’aube pointant à l’horizon"]},
  "altar": {"file": "coptic-liturgy-altar", "alt": [
   "كاهن يبخّر أمام المذبح في كنيسة قبطية، وحوله شماسان يحملان الشموع",
   "A priest offering incense before the altar of a Coptic church, with two deacons holding candles",
@@ -34,5 +49,9 @@
  "book-euchologion": {"file": "coptic-euchologion-book-cover", "alt": [
   "غلاف الخولاجي المقدس في تطبيق بيجوم: جلد أحمر وصليب قبطي ذهبي",
   "Cover of the Holy Euchologion in the Pijom app: red leather with a gold Coptic cross",
-  "Couverture du Saint Euchologe dans l’application Pijom : cuir rouge et croix copte dorée"]}
+  "Couverture du Saint Euchologe dans l’application Pijom : cuir rouge et croix copte dorée"]},
+ "book-psalmody": {"file": "coptic-psalmody-book-cover", "alt": [
+  "غلاف الإبصلمودية في تطبيق بيجوم: جلد أخضر وصليب قبطي ذهبي",
+  "Cover of the Psalmody in the Pijom app: green leather with a gold Coptic cross",
+  "Couverture de la Psalmodie dans l’application Pijom : cuir vert et croix copte dorée"]}
 }

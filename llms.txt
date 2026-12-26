@@ -1,10 +1,10 @@
 # Pijom
 
-> Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion and the Coptic calendar. No ads, no account.
+> Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
 
 - Name: Pijom (ⲡⲓϫⲱⲙ, بيجوم)
 - What it is: A Coptic Orthodox app for prayer and reading
-- Books: Agpeya, Holy Bible, Holy Euchologion (beta)
+- Books: Agpeya, Holy Bible, Holy Euchologion (beta), Psalmody (beta)
 - App languages: Arabic, English, French
 - Works on: Android
 - Price: Free, with no ads
@@ -34,10 +34,18 @@
 ### Holy Euchologion
 
 - The liturgies of St. Basil, St. Gregory and St. Cyril, with the Raising of Incense for evening and morning
-- Arabic, and Coptic in Arabic letters, side by side
+- Arabic beside Coptic, in Coptic script or in Arabic letters
 - Today’s liturgy: the one suggested for the date
 - A Liturgy map that shows where you are
 - Notes on the rites: why do we pray this?
+
+### Psalmody
+
+- Vespers, Midnight and Morning praise, with the Raising of Incense supplement
+- The Kiahk vigils: Seven and Four, with commentaries and praises
+- Today’s praise: what is said on the date you choose
+- Arabic beside Coptic
+- A map of the praise, and each piece on its own
 
 ### Every day
 
@@ -67,7 +75,7 @@
 
 ### What is Pijom?
 
-Pijom is a free Coptic Orthodox app for Android. It brings together the Agpeya to read and hear, the Holy Bible, the Holy Euchologion and the Coptic calendar in one app, with no ads and no account.
+Pijom is a free Coptic Orthodox app for Android. It brings together the Agpeya to read and hear, the Holy Bible, the Holy Euchologion, the Psalmody and the Coptic calendar in one app, with no ads and no account.
 
 ### Is Pijom really free?
 
@@ -83,19 +91,23 @@ Pijom is available for Android only at the moment, on Google Play.
 
 ### Does it work offline?
 
-Yes. The Agpeya texts come with the app. Bible copies and recordings are downloaded once, then work without a connection.
+Yes. The Agpeya texts come with the app. Bible copies, the Euchologion, the Psalmody and the recordings are downloaded once, then work without a connection.
 
 ### Which languages are the prayers in?
 
-The app and the Agpeya are in Arabic, English and French. The Euchologion is in Arabic and Coptic.
+The app and the Agpeya are in Arabic, English and French. The Euchologion and the Psalmody are in Arabic and Coptic.
 
 ### Can I listen to the Agpeya in Pijom?
 
-Yes. The hours are recorded, and the audio keeps playing when the screen is off. Recordings are for the Agpeya only, not for the Bible or the Euchologion.
+Yes. The hours are recorded, and the audio keeps playing when the screen is off. Recordings are for the Agpeya only, not for the Bible, the Euchologion or the Psalmody.
 
 ### Does Pijom have the Coptic Liturgy?
 
-Yes, in the Holy Euchologion, which is in beta and still being reviewed. It has the liturgies of St. Basil, St. Gregory and St. Cyril and the Raising of Incense for evening and morning, in Arabic and in Coptic written in Arabic letters.
+Yes, in the Holy Euchologion, which is in beta and still being reviewed. It has the liturgies of St. Basil, St. Gregory and St. Cyril and the Raising of Incense for evening and morning, in Arabic and in Coptic, in Coptic script.
+
+### Does Pijom have the Midnight Praise and the Kiahk praises?
+
+Yes, in the Psalmody, which is in beta and still being reviewed. It has the Annual and the Kiahk praises in Arabic and Coptic, and the app picks today’s praise from the date. Update the app to get it. More in The Psalmody is now in Pijom.
 
 ### Does Pijom have a Coptic calendar?
 
@@ -125,14 +137,22 @@ Prime, the Third, Sixth and Ninth Hours, Sunset, Compline and Midnight, with the
 
 The book of the Divine Liturgy in the Coptic Orthodox Church, with the parts of the priest, the deacon and the people. In Arabic it is called the Kholagy.
 
+### What is the Psalmody?
+
+The book of praises (Tasbeha) in the Coptic Orthodox Church, with canticles, theotokias, psalis and doxologies. The month of Kiahk has a Psalmody of its own, and its vigil is explained in What does Seven and Four mean?
+
 ## Pages in English
 
-- [Pijom: Agpeya, Bible and Coptic Liturgy App](https://pijom.github.io/en/): Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion and the Coptic calendar. No ads, no account.
-- [Pijom features: Agpeya, Bible, Euchologion](https://pijom.github.io/en/features/): Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Coptic calendar, prayer reminders and verse sharing.
-- [Questions about Pijom, the Agpeya and the Euchologion](https://pijom.github.io/en/faq/): What is Pijom? Is it free? Does it work offline? What are the Agpeya and the Euchologion? Short answers.
+- [Pijom: Agpeya, Bible, Coptic Liturgy & Psalmody App](https://pijom.github.io/en/): Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
+- [Pijom features: Agpeya, Bible, Liturgy, Psalmody](https://pijom.github.io/en/features/): Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar, prayer reminders and verse sharing.
+- [Questions about Pijom and the Coptic prayer books](https://pijom.github.io/en/faq/): What is Pijom? Is it free? Does it work offline? What are the Agpeya, the Euchologion and the Psalmody? Short answers.
 - [About Pijom: the name, the story, who makes it](https://pijom.github.io/en/about/): Pijom is Coptic for “the Book”. A personal spiritual project, begun in 2019, that gathers the Coptic books of prayer and reading in one free app.
-- [Pijom news: updates and articles](https://pijom.github.io/en/news/): An article with every Pijom update, and pieces on the Agpeya, the Euchologion and the Coptic calendar.
+- [Pijom news: updates and articles](https://pijom.github.io/en/news/): An article with every Pijom update, and pieces on the Agpeya, the Euchologion, the Psalmody and the Coptic calendar.
 - [Contact Pijom](https://pijom.github.io/en/contact/): Write to us with a question, a suggestion, or a mistake you found in a text in the Pijom app.
+- [The Psalmody is now in Pijom](https://pijom.github.io/en/news/psalmody/): Two new books, Annual and Kiahk, with Arabic beside Coptic and the praise of the day chosen by date.
+- [What does Seven and Four mean in Kiahk?](https://pijom.github.io/en/news/kiahk-seven-and-four/): Seven theotokias on four canticles: the order of the vigil, and what each word means.
+- [Coptic in its own letters](https://pijom.github.io/en/news/coptic-letters/): The Coptic text is now in the Euchologion and the Psalmody in Coptic script, in a font close to church books.
+- [Pijom 4.4: what changed](https://pijom.github.io/en/news/version-4-4/): A new book, a notice when any book has a newer version, and fixes for audio and screens.
 - [The Euchologion comes to Pijom, in beta](https://pijom.github.io/en/news/euchologion-beta/): Follow the Liturgy in Arabic and Coptic side by side, and open the Liturgy map to see where you are.
 - [The Coptic calendar, inside the app](https://pijom.github.io/en/news/coptic-calendar/): Both dates together, and a color for each fast and feast.
 - [When are the Agpeya hours prayed?](https://pijom.github.io/en/news/agpeya-hours/): The time of each hour, and what it recalls.
@@ -140,24 +160,32 @@ The book of the Divine Liturgy in the Coptic Orthodox Church, with the parts of 
 
 ## الصفحات بالعربية
 
-- [بيجوم: تطبيق الأجبية والكتاب المقدس والخولاجي](https://pijom.github.io/): تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والتقويم القبطي. بلا إعلانات وبلا حساب، بالعربية والإنجليزية والفرنسية.
-- [مميزات بيجوم: الأجبية والكتاب المقدس والخولاجي](https://pijom.github.io/features/): كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.
-- [أسئلة عن بيجوم والأجبية والخولاجي](https://pijom.github.io/faq/): ما هو بيجوم؟ هل هو مجاني؟ هل يعمل بدون إنترنت؟ وما هي الأجبية والخولاجي؟ إجابات قصيرة.
+- [بيجوم: الأجبية والكتاب المقدس والخولاجي والإبصلمودية](https://pijom.github.io/): تطبيق بيجوم المجاني: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس، والخولاجي، والإبصلمودية، والتقويم القبطي. بلا إعلانات وبلا حساب.
+- [مميزات بيجوم: الأجبية والإنجيل والخولاجي والإبصلمودية](https://pijom.github.io/features/): كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والإبصلمودية، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.
+- [أسئلة عن بيجوم والأجبية والخولاجي والإبصلمودية](https://pijom.github.io/faq/): ما هو بيجوم؟ هل هو مجاني؟ هل يعمل بدون إنترنت؟ وما هي الأجبية والخولاجي والإبصلمودية؟ إجابات قصيرة.
 - [عن بيجوم: الاسم والقصة ومن وراءه](https://pijom.github.io/about/): بيجوم كلمة قبطية تعني «الكتاب». مشروع روحي شخصي بدأ عام 2019 ليجمع كتب الصلاة والقراءة القبطية في تطبيق واحد مجاني.
-- [الجديد في بيجوم: مقالات وتحديثات](https://pijom.github.io/news/): مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتقويم القبطي.
+- [الجديد في بيجوم: مقالات وتحديثات](https://pijom.github.io/news/): مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتسبحة والتقويم القبطي.
 - [تواصل مع بيجوم](https://pijom.github.io/contact/): اكتب لنا عن سؤال أو اقتراح أو خطأ وجدته في نص داخل تطبيق بيجوم.
+- [الإبصلمودية وصلت إلى بيجوم](https://pijom.github.io/news/psalmody/): كتابان جديدان، السنوي والكيهكي: عربي وقبطي جنبًا إلى جنب، وتسبحة اليوم حسب التاريخ.
+- [ما معنى سبعة وأربعة في سهرات كيهك؟](https://pijom.github.io/news/kiahk-seven-and-four/): سبع ثيؤطوكيات على أربعة هوسات: ترتيب السهرة، ومعنى كل كلمة.
+- [القبطية بحروفها في الخولاجي](https://pijom.github.io/news/coptic-letters/): النص القبطي أصبح في الخولاجي والإبصلمودية بحروفه الأصلية، وبخط يشبه كتب الكنيسة.
+- [بيجوم 4.4: ما الذي تغيّر؟](https://pijom.github.io/news/version-4-4/): كتاب جديد، وتنبيه عند صدور نسخة أحدث من أي كتاب، وإصلاحات للصوت والشاشة.
 - [الخولاجي في بيجوم، نسخة تجريبية](https://pijom.github.io/news/euchologion-beta/): تابع القداس بالعربية والقبطية جنبًا إلى جنب، وافتح خريطة القداس لتعرف أين أنت.
 - [التقويم القبطي داخل التطبيق](https://pijom.github.io/news/coptic-calendar/): التاريخان معًا، ولون لكل صوم وعيد.
 - [متى تُصلّى سواعي الأجبية؟](https://pijom.github.io/news/agpeya-hours/): موعد كل ساعة، وما تذكّرنا به.
 
 ## Pages en français
 
-- [Pijom : Agpeya, Bible et liturgie copte](https://pijom.github.io/fr/): Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe et le calendrier copte. Sans publicité ni compte.
-- [Fonctions de Pijom : Agpeya, Bible, Euchologe](https://pijom.github.io/fr/features/): Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, le calendrier copte, les rappels de prière et le partage de versets.
-- [Questions sur Pijom, l’Agpeya et l’Euchologe](https://pijom.github.io/fr/faq/): Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya et l’Euchologe ? Réponses courtes.
+- [Pijom : Agpeya, Bible, liturgie et psalmodie coptes](https://pijom.github.io/fr/): Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe, la Psalmodie et le calendrier copte. Sans publicité.
+- [Fonctions de Pijom : Agpeya, Bible, liturgie, psalmodie](https://pijom.github.io/fr/features/): Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte, les rappels de prière et le partage de versets.
+- [Questions sur Pijom et les livres de prière coptes](https://pijom.github.io/fr/faq/): Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya, l’Euchologe et la Psalmodie ? Réponses courtes.
 - [À propos de Pijom : le nom, l’histoire, l’auteur](https://pijom.github.io/fr/about/): Pijom veut dire « le Livre » en copte. Un projet spirituel personnel, né en 2019, qui réunit les livres coptes de prière et de lecture dans une application gratuite.
-- [Actualités de Pijom : nouveautés et articles](https://pijom.github.io/fr/news/): Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe et le calendrier copte.
+- [Actualités de Pijom : nouveautés et articles](https://pijom.github.io/fr/news/): Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe, la Psalmodie et le calendrier copte.
 - [Contacter Pijom](https://pijom.github.io/fr/contact/): Écrivez-nous pour une question, une suggestion ou une erreur trouvée dans un texte de l’application Pijom.
+- [La Psalmodie arrive dans Pijom](https://pijom.github.io/fr/news/psalmody/): Deux nouveaux livres, annuel et de Kiahk : l’arabe à côté du copte, et la louange du jour selon la date.
+- [Que veut dire « Sept et Quatre » au mois de Kiahk ?](https://pijom.github.io/fr/news/kiahk-seven-and-four/): Sept théotokies sur quatre cantiques : l’ordre de la veillée, et le sens de chaque mot.
+- [Le copte dans ses propres lettres](https://pijom.github.io/fr/news/coptic-letters/): Le texte copte est maintenant dans l’Euchologe et la Psalmodie en écriture copte, avec une police proche des livres d’église.
+- [Pijom 4.4 : ce qui change](https://pijom.github.io/fr/news/version-4-4/): Un nouveau livre, un avis quand un livre a une version plus récente, et des corrections pour le son et les écrans.
 - [L’Euchologe arrive dans Pijom, en version bêta](https://pijom.github.io/fr/news/euchologion-beta/): Suivez la liturgie en arabe et en copte côte à côte, et ouvrez la carte de la liturgie pour vous repérer.
 - [Le calendrier copte dans l’application](https://pijom.github.io/fr/news/coptic-calendar/): Les deux dates ensemble, et une couleur pour chaque jeûne et chaque fête.
 - [Quand prie-t-on les heures de l’Agpeya ?](https://pijom.github.io/fr/news/agpeya-hours/): Le moment de chaque heure, et ce qu’elle rappelle.

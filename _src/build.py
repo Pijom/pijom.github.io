@@ -330,7 +330,7 @@ def home(lang):
 
 <section class="band mid paper">
 <h2>{t("three_h", lang)}</h2>
-<ul class="books">{book("ag", "agpeya", "hour-prime")}{book("bi", "bible", "lectern")}{book("eu", "euchologion", "altar", f'<span class="beta">{t("beta", lang)}</span>')}</ul>
+<ul class="books">{book("ag", "agpeya", "hour-prime")}{book("bi", "bible", "lectern")}{book("eu", "euchologion", "altar", f'<span class="beta">{t("beta", lang)}</span>')}{book("ps", "psalmody", "virgins", f'<span class="beta">{t("beta", lang)}</span>')}</ul>
 </section>
 
 <section class="band mid show">
