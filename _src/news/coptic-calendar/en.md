@@ -21,3 +21,5 @@ Open the Menu and choose the Coptic calendar. It is inside the Euchologion too, 
 
 ## Why the date matters
 The Liturgy itself changes with the day. So the Euchologion suggests “today’s liturgy” from the date you choose in the calendar.
+
+The [Katameros](/en/news/katameros/) uses the same date to show the readings of the day.

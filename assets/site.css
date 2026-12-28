@@ -156,14 +156,15 @@ html:not(.js) .opening{height:auto}
 html:not(.js) .stage{--o:1;--u:1}
 
 /* The books: each cover opens once as it comes into view, and again on hover */
-.books{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.5rem,3vw,3rem);margin-top:3.5rem;max-width:76rem}
+.books{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(1.5rem,2.5vw,2.5rem);margin-top:3.5rem;max-width:88rem}
+@media(min-width:901px) and (max-width:1100px){.books{grid-template-columns:repeat(6,1fr)}.books li{grid-column:span 2}.books li:nth-child(4){grid-column:2/span 2}}
 .vol{position:relative;aspect-ratio:2/3;width:min(100%,300px);margin:0 auto 1.75rem;direction:ltr;perspective:1200px;border-radius:4px;background:#2b070b;box-shadow:0 1rem 1.75rem #0c0a1040}
 .vol div{position:absolute;inset:0;overflow:hidden;border-radius:4px}
 .vol div img{width:100%;height:100%;object-fit:cover}
 .vol>img{position:absolute;inset:0;width:100%;height:100%;border-radius:4px;transform-origin:left;transition:transform .7s cubic-bezier(.3,.7,.2,1);box-shadow:0 0 1.8rem #00000059}
 .books li:hover .vol>img,.books li:focus-within .vol>img{transform:rotateY(-40deg)}
 .vol.seen>img{animation:peek 1.8s cubic-bezier(.4,0,.2,1)}
-.books li:nth-child(2) .vol>img{animation-delay:.18s}.books li:nth-child(3) .vol>img{animation-delay:.36s}.books li:nth-child(4) .vol>img{animation-delay:.54s}
+.books li:nth-child(2) .vol>img{animation-delay:.18s}.books li:nth-child(3) .vol>img{animation-delay:.36s}.books li:nth-child(4) .vol>img{animation-delay:.54s}.books li:nth-child(5) .vol>img{animation-delay:.72s}
 @keyframes peek{45%{transform:rotateY(-62deg)}}
 .books h3 a{text-decoration:none}
 .books h3 a:hover{color:var(--link)}
@@ -336,4 +337,4 @@ dd{margin:0;font-weight:700}
 }
 
 /* Saving a picture takes more than a right click, a drag or a long press. A screenshot always works; see site.js. */
-img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+img,video{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}

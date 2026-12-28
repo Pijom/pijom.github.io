@@ -313,7 +313,7 @@ def home(lang):
 
 <section class="band mid" id="video">
 <h2>{t("video_h", lang)}</h2><p class="lead">{t("video_p", lang)}</p>
-<div class="video"><video controls playsinline preload="none" poster="/assets/img/video-{lang}.webp" width="1280" height="720" src="/assets/video/pijom-{lang}.mp4"></video>
+<div class="video"><video controls controlslist="nodownload" disablepictureinpicture playsinline preload="none" poster="/assets/img/video-{lang}.webp" width="1280" height="720" src="/assets/video/pijom-{lang}.mp4"></video>
 <button class="play" type="button" aria-label="{t("video_play", lang)}">{icon("play")}</button></div>
 </section>
 
@@ -330,7 +330,7 @@ def home(lang):
 
 <section class="band mid paper">
 <h2>{t("three_h", lang)}</h2>
-<ul class="books">{book("ag", "agpeya", "hour-prime")}{book("bi", "bible", "lectern")}{book("eu", "euchologion", "altar", f'<span class="beta">{t("beta", lang)}</span>')}{book("ps", "psalmody", "virgins", f'<span class="beta">{t("beta", lang)}</span>')}</ul>
+<ul class="books">{book("ag", "agpeya", "hour-prime")}{book("bi", "bible", "lectern")}{book("eu", "euchologion", "altar", f'<span class="beta">{t("beta", lang)}</span>')}{book("ps", "psalmody", "virgins", f'<span class="beta">{t("beta", lang)}</span>')}{book("ka", "katameros", "katameros", f'<span class="beta">{t("beta", lang)}</span>')}</ul>
 </section>
 
 <section class="band mid show">
@@ -357,7 +357,7 @@ def home(lang):
     site = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#site', 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ'], 'url': SITE + '/', 'inLanguage': list(LANGS), 'publisher': {'@id': ORG['@id']}}
     app = {'@context': 'https://schema.org', '@type': 'MobileApplication', **APP_ID, 'name': 'Pijom', 'alternateName': ['بيجوم', 'ⲡⲓϫⲱⲙ', 'Pijom: Agpeya, Bible, Liturgy'],
            'description': html.unescape(t('desc', lang)), 'url': SITE + base, 'image': f'{SITE}/assets/img/share-{lang}.jpg', 'installUrl': STORE, 'sameAs': [STORE],
-           'screenshot': [f'{SITE}/assets/img/pijom-app-{x}-{lang}.webp' for x in ('home', 'agpeya', 'audio', 'study')],
+           'screenshot': [f'{SITE}/assets/img/pijom-app-{x}-{lang}.webp' for x in ('home', 'agpeya', 'katameros', 'search', 'audio', 'study')],
            'featureList': [html.unescape(f'{pick(x["h"], lang)}: {pick(x["p"], lang)}') for x in P['features']['blocks']],
            'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'inLanguage': list(LANGS), 'isAccessibleForFree': True,
            'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, 'author': ORG}

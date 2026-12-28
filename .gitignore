@@ -1,0 +1,13 @@
+# IDE
+.idea/
+*.iml
+
+# Local agent skills
+skills/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
