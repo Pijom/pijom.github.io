@@ -1,58 +1,682 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://pijom.github.io/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-audio-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-audio-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-audio-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/features/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-search-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-dark-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-share-ar.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/features/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-search-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-dark-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-share-en.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/features/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-study-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-search-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-home-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-dark-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/pijom-app-share-fr.webp</image:loc></image:image><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/faq/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/faq/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/faq/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/about/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/about/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/about/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/><image:image><image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/contact/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/></url>
-<url><loc>https://pijom.github.io/en/contact/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/></url>
-<url><loc>https://pijom.github.io/fr/contact/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/></url>
-<url><loc>https://pijom.github.io/news/katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/bible-search/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/bible-search/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/bible-search/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/version-4-6/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/version-4-6/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/version-4-6/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/coptic-christmas/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/coptic-christmas/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/coptic-christmas/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/what-is-the-katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/what-is-the-katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/what-is-the-katameros/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/psalmody/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/><image:image><image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/psalmody/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/><image:image><image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/psalmody/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/><image:image><image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/kiahk-seven-and-four/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/><image:image><image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/kiahk-seven-and-four/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/><image:image><image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/kiahk-seven-and-four/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/><image:image><image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/coptic-letters/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/coptic-letters/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/coptic-letters/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/version-4-4/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/version-4-4/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/version-4-4/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/><image:image><image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/euchologion-beta/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/euchologion-beta/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/euchologion-beta/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/><image:image><image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/coptic-calendar/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/><image:image><image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/coptic-calendar/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/><image:image><image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/coptic-calendar/</loc><lastmod>2026-12-28</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/><image:image><image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/news/agpeya-hours/</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/en/news/agpeya-hours/</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/fr/news/agpeya-hours/</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/><xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/><image:image><image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc></image:image></url>
-<url><loc>https://pijom.github.io/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://pijom.github.io/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-audio-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-audio-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/agpeya-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/holy-bible-coptic-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-katameros-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-audio-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-prayer-book-day.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/features/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-search-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-dark-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-share-ar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/features/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-search-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-dark-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-share-en.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/features/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/features/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/features/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-agpeya-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-study-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-search-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-euchologion-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-psalmody-book-cover.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-katameros-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-home-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-dark-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-app-share-fr.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/faq/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/faq/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/faq/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/faq/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/about/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/about/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/about/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/about/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/about/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/church-curtain-open-to-cross.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/contact/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/contact/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/contact/</loc>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/contact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/contact/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/contact/"/>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-deacon-reading-katameros.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/bible-search/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/bible-search/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/bible-search/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/bible-search/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/bible-search/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/version-4-6/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/version-4-6/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/version-4-6/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-6/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-6/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-five-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/coptic-christmas/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/coptic-christmas/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/coptic-christmas/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-christmas/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-christmas/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/what-is-the-katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/what-is-the-katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/what-is-the-katameros/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/what-is-the-katameros/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/what-is-the-katameros/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/psalmody/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/psalmody/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/psalmody/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/psalmody/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/psalmody/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/annual-and-kiahk-psalmody-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/kiahk-seven-and-four/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/kiahk-seven-and-four/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/kiahk-seven-and-four/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/kiahk-seven-and-four/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/kiahk-seven-and-four/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/wise-virgins-with-lamps-midnight.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/coptic-letters/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/coptic-letters/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/coptic-letters/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-letters/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-letters/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-book-on-lectern.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/version-4-4/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/version-4-4/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/version-4-4/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/version-4-4/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/version-4-4/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/pijom-four-coptic-books.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/euchologion-beta/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/euchologion-beta/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/euchologion-beta/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/euchologion-beta/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/euchologion-beta/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/coptic-liturgy-altar.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/coptic-calendar/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/coptic-calendar/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/coptic-calendar/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/coptic-calendar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/coptic-calendar/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/cross-at-sunset-prayer.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/news/agpeya-hours/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/en/news/agpeya-hours/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/fr/news/agpeya-hours/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://pijom.github.io/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pijom.github.io/en/news/agpeya-hours/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://pijom.github.io/fr/news/agpeya-hours/"/>
+        <image:image>
+            <image:loc>https://pijom.github.io/assets/img/christ-resurrection-empty-tomb.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://pijom.github.io/privacy.html</loc>
+    </url>
 </urlset>
