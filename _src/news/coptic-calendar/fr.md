@@ -21,3 +21,5 @@ Ouvrez le Menu et choisissez le calendrier copte. Il se trouve aussi dans l’Eu
 
 ## Pourquoi la date compte
 La liturgie elle-même change avec le jour. L’Euchologe propose donc « la liturgie du jour » selon la date choisie dans le calendrier.
+
+Le [Katameros](/fr/news/katameros/) se sert de la même date pour montrer les lectures du jour.

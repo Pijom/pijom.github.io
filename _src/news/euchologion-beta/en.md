@@ -17,5 +17,8 @@ You choose which languages appear and in what order, and each line stays level w
 ## The Liturgy map
 Open the map to see every part of the Liturgy and where you are now. One tap takes you to any part.
 
+## The readings of the day in their place
+When you have downloaded the [Katameros](/en/news/katameros/), the readings of the day appear inside the Liturgy itself.
+
 ## Help us review it
 If you find a mistake in a text or a translation, write to us from the [Contact page](/en/contact/) and name the part.

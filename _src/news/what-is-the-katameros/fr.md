@@ -1,7 +1,7 @@
 title: Qu’est-ce que le Katameros ? Les lectures coptes du jour
 summary: Le lectionnaire de l’Église copte : ce qu’on lit aux vêpres, aux matines et à la liturgie, et comment la date décide.
 date: 2026-12-28
-order: 2
+order: 5
 image: lectern
 
 Le Katameros est le lectionnaire de l’Église copte orthodoxe. Il fixe des passages de la Bible pour chaque jour de l’année copte : toutes les églises entendent ainsi les mêmes lectures le même jour.
@@ -34,3 +34,6 @@ Les quatre dimanches de Kiahk ont des lectures qui préparent à la Nativité. L
 
 ## Partez de la date copte
 Tout commence par la date copte. Vous la trouvez dans [le calendrier copte de Pijom](/fr/news/coptic-calendar/), à côté de la date grégorienne, avec les jeûnes et les fêtes.
+
+## Lisez-le dans Pijom
+Le Katameros est maintenant dans Pijom, en arabe et en copte, et s’ouvre sur les lectures du jour. À lire : [Le Katameros dans Pijom](/fr/news/katameros/).

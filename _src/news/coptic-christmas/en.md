@@ -1,7 +1,7 @@
 title: Why is Coptic Christmas on January 7?
 summary: The feast has not moved: it is 29 Kiahk in the Coptic calendar. The civil calendar changed, and the gap is now 13 days.
 date: 2026-12-28
-order: 1
+order: 4
 image: hour-prime
 
 The Coptic Orthodox Church celebrates the Nativity on 29 Kiahk in the Coptic calendar. That day now falls on January 7 in the Gregorian calendar, the one most countries use.

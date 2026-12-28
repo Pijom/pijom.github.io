@@ -17,5 +17,8 @@ Vous choisissez les langues affichées et leur ordre, et chaque ligne reste en f
 ## La carte de la liturgie
 Ouvrez la carte pour voir toutes les parties de la liturgie et où vous en êtes. Une touche suffit pour aller à une autre partie.
 
+## Les lectures du jour à leur place
+Quand vous avez téléchargé le [Katameros](/fr/news/katameros/), les lectures du jour apparaissent dans la liturgie elle-même.
+
 ## Aidez-nous à le relire
 Si vous trouvez une erreur dans un texte ou une traduction, écrivez-nous depuis la [page Contact](/fr/contact/) en indiquant la partie.

@@ -53,5 +53,17 @@
  "book-psalmody": {"file": "coptic-psalmody-book-cover", "alt": [
   "غلاف الإبصلمودية في تطبيق بيجوم: جلد أخضر وصليب قبطي ذهبي",
   "Cover of the Psalmody in the Pijom app: green leather with a gold Coptic cross",
-  "Couverture de la Psalmodie dans l’application Pijom : cuir vert et croix copte dorée"]}
+  "Couverture de la Psalmodie dans l’application Pijom : cuir vert et croix copte dorée"]},
+ "book-katameros": {"file": "coptic-katameros-book-cover", "alt": [
+  "غلاف القطمارس في تطبيق بيجوم: جلد بنفسجي وصليب قبطي ذهبي",
+  "Cover of the Katameros in the Pijom app: purple leather with a gold Coptic cross",
+  "Couverture du Katameros dans l’application Pijom : cuir violet et croix copte dorée"]},
+ "katameros": {"file": "coptic-deacon-reading-katameros", "alt": [
+  "شماس يقرأ من القطمارس على المنجلية في كنيسة قبطية، وبجواره ولدان يحملان الشموع",
+  "A deacon reading from the Katameros at the lectern of a Coptic church, with two boys holding candles",
+  "Un diacre lit le Katameros au lutrin d’une église copte, entre deux garçons portant des cierges"]},
+ "five-books": {"file": "pijom-five-coptic-books", "alt": [
+  "أغلفة الكتب الخمسة في بيجوم: الأجبية والكتاب المقدس والخولاجي والإبصلمودية والقطمارس",
+  "Covers of the five books in Pijom: Agpeya, Holy Bible, Euchologion, Psalmody and Katameros",
+  "Couvertures des cinq livres de Pijom : Agpeya, Sainte Bible, Euchologe, Psalmodie et Katameros"]}
 }

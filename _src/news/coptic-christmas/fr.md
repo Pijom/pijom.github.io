@@ -1,7 +1,7 @@
 title: Pourquoi le Noël copte est-il le 7 janvier ?
 summary: La fête n’a pas bougé : c’est le 29 Kiahk du calendrier copte. Le calendrier civil a changé, et l’écart est de 13 jours.
 date: 2026-12-28
-order: 1
+order: 4
 image: hour-prime
 
 L’Église copte orthodoxe fête la Nativité le 29 Kiahk du calendrier copte. Ce jour tombe aujourd’hui le 7 janvier du calendrier grégorien, celui de la plupart des pays.

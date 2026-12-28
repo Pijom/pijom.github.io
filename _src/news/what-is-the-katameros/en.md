@@ -1,7 +1,7 @@
 title: What is the Katameros? The Coptic daily readings
 summary: The lectionary of the Coptic Church: what is read at Vespers, Matins and the Liturgy, and how the date decides.
 date: 2026-12-28
-order: 2
+order: 5
 image: lectern
 
 The Katameros is the lectionary of the Coptic Orthodox Church. It sets passages of the Bible for every day of the Coptic year, so that all the churches hear the same readings on the same day.
@@ -34,3 +34,6 @@ The four Sundays of Kiahk have readings of their own that prepare for the Nativi
 
 ## Start from today’s Coptic date
 All of this begins with the Coptic date. You will find it in [Pijom’s Coptic calendar](/en/news/coptic-calendar/), next to the Gregorian date, with the fasts and feasts.
+
+## Read it in Pijom
+The Katameros is now in Pijom, in Arabic and Coptic, and opens on the readings of the day. See [The Katameros is in Pijom](/en/news/katameros/).
