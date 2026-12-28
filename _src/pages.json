@@ -1,7 +1,7 @@
 {
  "features": {
   "title": ["مميزات بيجوم: الأجبية والإنجيل والخولاجي والإبصلمودية", "Pijom features: Agpeya, Bible, Liturgy, Psalmody", "Fonctions de Pijom : Agpeya, Bible, liturgie, psalmodie"],
-  "desc": ["كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والإبصلمودية، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.", "Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar, prayer reminders and verse sharing.", "Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte, les rappels de prière et le partage de versets."],
+  "desc": ["كل ما في تطبيق بيجوم: صلوات الأجبية مقروءة ومسموعة، والكتاب المقدس بدون إنترنت، والخولاجي، والإبصلمودية، والتقويم القبطي، والتذكير بالصلاة، ومشاركة الآيات.", "All of Pijom: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar and prayer reminders.", "Tout Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte et les rappels de prière."],
   "h": ["كل ما في بيجوم", "Everything in Pijom", "Tout ce que contient Pijom"],
   "p": ["سبعة أقسام، من الصلاة إلى المشاركة.", "Seven parts, from prayer to sharing.", "Sept parties, de la prière au partage."],
   "blocks": [

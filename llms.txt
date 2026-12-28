@@ -1,6 +1,6 @@
 # Pijom
 
-> Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
+> Free Coptic Orthodox app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
 
 - Name: Pijom (ⲡⲓϫⲱⲙ, بيجوم)
 - What it is: A Coptic Orthodox app for prayer and reading
@@ -141,14 +141,24 @@ The book of the Divine Liturgy in the Coptic Orthodox Church, with the parts of 
 
 The book of praises (Tasbeha) in the Coptic Orthodox Church, with canticles, theotokias, psalis and doxologies. The month of Kiahk has a Psalmody of its own, and its vigil is explained in What does Seven and Four mean?
 
+### What is the Katameros?
+
+The lectionary of the Coptic Orthodox Church: the Bible readings of every day of the Coptic year, for Vespers, Matins and the Liturgy. How the readings of a day are chosen is explained in What is the Katameros?
+
+### Why is Coptic Christmas on January 7?
+
+Because the feast is on 29 Kiahk in the Coptic calendar, which now falls on January 7. The 13 days between it and December 25 come from the calendar reform of 1582. More in this article.
+
 ## Pages in English
 
-- [Pijom: Agpeya, Bible, Coptic Liturgy & Psalmody App](https://pijom.github.io/en/): Pijom is a free Coptic Orthodox prayer app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
-- [Pijom features: Agpeya, Bible, Liturgy, Psalmody](https://pijom.github.io/en/features/): Everything in the Pijom app: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar, prayer reminders and verse sharing.
+- [Pijom: Agpeya, Bible, Coptic Liturgy & Psalmody App](https://pijom.github.io/en/): Free Coptic Orthodox app for Android: the Agpeya to read and hear, the Holy Bible, the Euchologion, the Psalmody and the Coptic calendar. No ads.
+- [Pijom features: Agpeya, Bible, Liturgy, Psalmody](https://pijom.github.io/en/features/): All of Pijom: the Agpeya to read and hear, an offline Bible with notes, the Euchologion, the Psalmody, the Coptic calendar and prayer reminders.
 - [Questions about Pijom and the Coptic prayer books](https://pijom.github.io/en/faq/): What is Pijom? Is it free? Does it work offline? What are the Agpeya, the Euchologion and the Psalmody? Short answers.
 - [About Pijom: the name, the story, who makes it](https://pijom.github.io/en/about/): Pijom is Coptic for “the Book”. A personal spiritual project, begun in 2019, that gathers the Coptic books of prayer and reading in one free app.
 - [Pijom news: updates and articles](https://pijom.github.io/en/news/): An article with every Pijom update, and pieces on the Agpeya, the Euchologion, the Psalmody and the Coptic calendar.
 - [Contact Pijom](https://pijom.github.io/en/contact/): Write to us with a question, a suggestion, or a mistake you found in a text in the Pijom app.
+- [Why is Coptic Christmas on January 7?](https://pijom.github.io/en/news/coptic-christmas/): The feast has not moved: it is 29 Kiahk in the Coptic calendar. The civil calendar changed, and the gap is now 13 days.
+- [What is the Katameros? The Coptic daily readings](https://pijom.github.io/en/news/what-is-the-katameros/): The lectionary of the Coptic Church: what is read at Vespers, Matins and the Liturgy, and how the date decides.
 - [The Psalmody is now in Pijom](https://pijom.github.io/en/news/psalmody/): Two new books, Annual and Kiahk, with Arabic beside Coptic and the praise of the day chosen by date.
 - [What does Seven and Four mean in Kiahk?](https://pijom.github.io/en/news/kiahk-seven-and-four/): Seven theotokias on four canticles: the order of the vigil, and what each word means.
 - [Coptic in its own letters](https://pijom.github.io/en/news/coptic-letters/): The Coptic text is now in the Euchologion and the Psalmody in Coptic script, in a font close to church books.
@@ -166,6 +176,8 @@ The book of praises (Tasbeha) in the Coptic Orthodox Church, with canticles, the
 - [عن بيجوم: الاسم والقصة ومن وراءه](https://pijom.github.io/about/): بيجوم كلمة قبطية تعني «الكتاب». مشروع روحي شخصي بدأ عام 2019 ليجمع كتب الصلاة والقراءة القبطية في تطبيق واحد مجاني.
 - [الجديد في بيجوم: مقالات وتحديثات](https://pijom.github.io/news/): مقال مع كل تحديث لتطبيق بيجوم، وموضوعات عن الأجبية والخولاجي والتسبحة والتقويم القبطي.
 - [تواصل مع بيجوم](https://pijom.github.io/contact/): اكتب لنا عن سؤال أو اقتراح أو خطأ وجدته في نص داخل تطبيق بيجوم.
+- [لماذا يحتفل الأقباط بعيد الميلاد يوم 7 يناير؟](https://pijom.github.io/news/coptic-christmas/): العيد ثابت في التقويم القبطي يوم 29 كيهك. الذي تغيّر هو التقويم الميلادي، والفرق الآن 13 يومًا.
+- [ما هو القطمارس، وكيف تُختار قراءات كل يوم؟](https://pijom.github.io/news/what-is-the-katameros/): كتاب قراءات الكنيسة القبطية: ماذا يُقرأ في عشية وباكر والقداس، وكيف يحدد التاريخ فصول اليوم.
 - [الإبصلمودية وصلت إلى بيجوم](https://pijom.github.io/news/psalmody/): كتابان جديدان، السنوي والكيهكي: عربي وقبطي جنبًا إلى جنب، وتسبحة اليوم حسب التاريخ.
 - [ما معنى سبعة وأربعة في سهرات كيهك؟](https://pijom.github.io/news/kiahk-seven-and-four/): سبع ثيؤطوكيات على أربعة هوسات: ترتيب السهرة، ومعنى كل كلمة.
 - [القبطية بحروفها في الخولاجي](https://pijom.github.io/news/coptic-letters/): النص القبطي أصبح في الخولاجي والإبصلمودية بحروفه الأصلية، وبخط يشبه كتب الكنيسة.
@@ -176,12 +188,14 @@ The book of praises (Tasbeha) in the Coptic Orthodox Church, with canticles, the
 
 ## Pages en français
 
-- [Pijom : Agpeya, Bible, liturgie et psalmodie coptes](https://pijom.github.io/fr/): Pijom, application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Sainte Bible, l’Euchologe, la Psalmodie et le calendrier copte. Sans publicité.
-- [Fonctions de Pijom : Agpeya, Bible, liturgie, psalmodie](https://pijom.github.io/fr/features/): Tout ce que contient Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte, les rappels de prière et le partage de versets.
+- [Pijom : Agpeya, Bible, liturgie et psalmodie coptes](https://pijom.github.io/fr/): Application copte orthodoxe gratuite pour Android : l’Agpeya à lire et à écouter, la Bible, l’Euchologe, la Psalmodie et le calendrier copte.
+- [Fonctions de Pijom : Agpeya, Bible, liturgie, psalmodie](https://pijom.github.io/fr/features/): Tout Pijom : l’Agpeya à lire et à écouter, la Bible hors ligne avec notes, l’Euchologe, la Psalmodie, le calendrier copte et les rappels de prière.
 - [Questions sur Pijom et les livres de prière coptes](https://pijom.github.io/fr/faq/): Qu’est-ce que Pijom ? Est-ce gratuit ? Fonctionne-t-il hors ligne ? Que sont l’Agpeya, l’Euchologe et la Psalmodie ? Réponses courtes.
 - [À propos de Pijom : le nom, l’histoire, l’auteur](https://pijom.github.io/fr/about/): Pijom veut dire « le Livre » en copte. Un projet spirituel personnel, né en 2019, qui réunit les livres coptes de prière et de lecture dans une application gratuite.
 - [Actualités de Pijom : nouveautés et articles](https://pijom.github.io/fr/news/): Un article à chaque mise à jour de Pijom, et des textes sur l’Agpeya, l’Euchologe, la Psalmodie et le calendrier copte.
 - [Contacter Pijom](https://pijom.github.io/fr/contact/): Écrivez-nous pour une question, une suggestion ou une erreur trouvée dans un texte de l’application Pijom.
+- [Pourquoi le Noël copte est-il le 7 janvier ?](https://pijom.github.io/fr/news/coptic-christmas/): La fête n’a pas bougé : c’est le 29 Kiahk du calendrier copte. Le calendrier civil a changé, et l’écart est de 13 jours.
+- [Qu’est-ce que le Katameros ? Les lectures coptes du jour](https://pijom.github.io/fr/news/what-is-the-katameros/): Le lectionnaire de l’Église copte : ce qu’on lit aux vêpres, aux matines et à la liturgie, et comment la date décide.
 - [La Psalmodie arrive dans Pijom](https://pijom.github.io/fr/news/psalmody/): Deux nouveaux livres, annuel et de Kiahk : l’arabe à côté du copte, et la louange du jour selon la date.
 - [Que veut dire « Sept et Quatre » au mois de Kiahk ?](https://pijom.github.io/fr/news/kiahk-seven-and-four/): Sept théotokies sur quatre cantiques : l’ordre de la veillée, et le sens de chaque mot.
 - [Le copte dans ses propres lettres](https://pijom.github.io/fr/news/coptic-letters/): Le texte copte est maintenant dans l’Euchologe et la Psalmodie en écriture copte, avec une police proche des livres d’église.

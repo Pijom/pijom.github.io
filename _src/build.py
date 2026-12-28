@@ -313,7 +313,7 @@ def home(lang):
 
 <section class="band mid" id="video">
 <h2>{t("video_h", lang)}</h2><p class="lead">{t("video_p", lang)}</p>
-<div class="video"><video controls playsinline preload="none" poster="/assets/img/video-{lang}.webp" width="1280" height="720" src="/assets/video/pijom-{lang}.mp4"></video>
+<div class="video"><video controls controlslist="nodownload" disablepictureinpicture playsinline preload="none" poster="/assets/img/video-{lang}.webp" width="1280" height="720" src="/assets/video/pijom-{lang}.mp4"></video>
 <button class="play" type="button" aria-label="{t("video_play", lang)}">{icon("play")}</button></div>
 </section>
 
